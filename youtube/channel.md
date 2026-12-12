@@ -18,4 +18,4 @@
 - Competitor / inspiration channels:
 - Topics to avoid:
 - Brand colours / thumbnail style: deep purple/indigo starry background with orange-gold accents; logo is a half-purple, half-orange brain
-- OpenArt project + folder for generated media:
+- OpenArt project + folder for generated media: project "Personal Project" (id PT28NFF51Yd5OvTjQwkb); one folder per video named "Xplane - <video>". Geminids Short folder id G11AHqgk94BzVqx34XqF.

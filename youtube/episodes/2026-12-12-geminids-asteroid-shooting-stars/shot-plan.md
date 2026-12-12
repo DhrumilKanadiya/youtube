@@ -1,8 +1,88 @@
 # Shot plan: Geminids Short (2026-12-12)
 
+**Generation status: NOT approved. Nothing has been generated, uploaded or charged.**
+
+## Route: animated stills (recommended for budget)
+
+**Total: 225 credits for 15 images (3 character reference sheets + 11 shot stills + 1 cover). Account balance: 1,574 credits, so this fits with 1,349 left over.** Quoted 2026-12-12 with openart_model_cost.
+
+| Item | Count | Model / mode | Config | Credits each | Credits |
+|------|-------|--------------|--------|--------------|---------|
+| Character reference sheets (Bulby, Pebble, orange character) | 3 | Seedream 4.5 (`byte-plus-seedream-4-5`), text2image | 9:16, 2K, 1 image | 15 | 45 |
+| Shot stills S1-S11 | 11 | Seedream 4.5, image2image (character sheets as references) | 9:16, 2K, 1 image | 15 | 165 |
+| Cover (thumbnail.md Concept A, "Bulby sees it") | 1 | Seedream 4.5, image2image (Bulby sheet as reference) | 9:16, 2K, 1 image | 15 | 15 |
+| **Total** | **15** | | | | **225** |
+
+- **Why Seedream 4.5:** it's what was asked for, thumbnail.md already uses it, and OpenArt says it's strong on 2D-animation styling. image2image accepts up to 14 reference images, so the character sheets keep Bulby, Pebble and the orange character looking the same in every still. Adding references doesn't change the price: a 3-reference quote came back at 15 credits, the same as no references.
+- **Cheaper option, not recommended:** Seedream 5.5 costs 9 (text2image) or 13 (image2image) credits per image, but it only renders 1K, which is below the Short's 1080x1920. The same 15 images would cost 3 x 9 + 12 x 13 = 183 credits. Use it only if 1K upscaled in the editor is acceptable.
+- **Optional saving:** the orange character appears in only one still (S11). Dropping its sheet and describing it in words saves 15 credits (210 total), with a small risk it looks off-model.
+- **Retries:** if a still comes out off-model, re-running it costs another 15 credits. Even 10 retries keeps the total at 375, well under the balance.
+- **Batch order:** generate the 3 character sheets first and check them, then submit the 11 stills and the cover in one batch, each with the sheets it needs as Image 1, 2, 3.
+- **Where to save:** channel.md leaves the OpenArt project and folder blank. Choose one before generating.
+- **Text:** no lettering is generated in the stills, except the short labels "3200 PHAETHON" (S3) and "SOHO" (S6). Every caption is added in the editor. If a label comes out garbled, cover it with an editor text label.
+
+### Style block (paste into every still prompt)
+"Vertical 9:16 cartoon illustration, bold clean 2D animation style with thick black outlines and flat cel shading, cute friendly kids-cartoon look, deep purple and indigo starry night palette with orange-gold accents and bright yellow meteor streaks, high contrast, saturated. Keep the top third of the frame calm and uncluttered for captions added later. No text, no letters, no logos, no watermark unless stated."
+
+### Character sheets (text2image, 9:16, 2K)
+- **Ref 1, Bulby:** "Character reference sheet on a plain light-purple background: full body front view and a large face close-up of a cute cartoon lightbulb character: round glowing warm-yellow glass bulb head with big friendly black oval eyes and a small smile, grey screw-thread base as a neck, thin black stick-figure arms and legs, wearing blue striped pyjamas. Bold clean 2D animation style, thick black outlines, flat cel shading. No text."
+- **Ref 2, Pebble:** "Character reference sheet on a plain deep-purple background: front view and three-quarter view of a small round lumpy grey-gold space rock with big shiny cartoon eyes and tiny stubby arms, cute and friendly, closed smiling mouth, orange-gold rim light. Bold clean 2D animation style, thick outlines, flat cel shading. No text."
+- **Ref 3, orange character:** "Character reference sheet on a plain light-purple background: full body front view of a small round bright-orange cartoon character with big eyes, a cheerful smile and thin black stick-figure arms and legs. Bold clean 2D animation style, thick black outlines, flat cel shading. No text."
+
+### Stills (image2image, 9:16, 2K, each prompt = Style block + the text below)
+
+| Still | Time | On screen | References | Prompt (after the Style block) | Editor motion |
+|-------|------|-----------|------------|-------------------------------|---------------|
+| S1 | 0:00-0:02 | 2 s | Image 1 = Bulby | "Bulby from Image 1, in blue striped pyjamas, stands at a cosy bedroom window seen from inside the room, medium shot, his bulb flickering bright in surprise, eyes wide. Through the window, a deep purple sky with one huge bright yellow shooting star ripping diagonally across it." | Hard open, no fade. Quick 2-frame white flash at 0:00, then a fast 105% to 110% zoom-in. Small 3-frame shake on the flash. Optional yellow streak overlay crossing the window. |
+| S2 | 0:02-0:07 | 5 s | none needed (text2image is fine) | "Wide view of a deep purple starry night sky full of many bright yellow shooting-star streaks, seen as if just pushed out through a window frame at the bottom edge. A cute cartoon comet with a soft dusty tail floats in the middle right." | Slow zoom-out 115% to 100% (the "push out through the window"). At about 0:05 a red X sticker stamps onto the comet with a scale-bounce (130% to 100%) and a small shake. |
+| S3 | 0:07-0:10 | 3 s | Image 1 = Pebble | "Deep space. A lumpy grey asteroid with a small name tag reading 3200 PHAETHON hangs in the centre. Pebble from Image 1 sits on top of it and waves happily at the viewer." | Fast zoom-in 100% to 120% over the first 0.5 s, then hold with a slow drift. Gentle 2-degree wobble on Pebble if your editor can mask him. |
+| S4 | 0:10-0:14 | 4 s | Image 1 = Pebble | "Split-screen composition with a thin glowing vertical divider. Left half: a neat row of four small cute cartoon comets with dusty tails. Right half: one lumpy grey asteroid alone, with Pebble from Image 1 sitting on it, pointing proudly at himself." | Static. Slide the left half in from the left and the right half in from the right (0.3 s each), then a slow 100% to 104% zoom. |
+| S5 | 0:14-0:15 | 1 s | Image 1 = Bulby | "Extreme close-up of Bulby's face from Image 1 at the bedroom window, bulb buzzing and glowing extra bright, eyes huge, mouth open in a surprised O, small comic surprise lines around his head." | Snap zoom-in (100% to 125% in 4 frames) and a strong shake for the whole second. "?!" sticker pops in. Buzz SFX. |
+| S6 | 0:15-0:20 | 5 s | Image 1 = Pebble (for the asteroid look) | "Wide space scene: a glowing cartoon Sun at the left; the lumpy grey asteroid with Pebble from Image 1 swings close past it, with a thin glowing orange-yellow tail streaming behind it. A small cute cartoon spacecraft labelled SOHO floats in the upper right, pointing a camera at the asteroid." | Slow pan right to left (about 8% of the width) over 5 s. At about 0:16 a white camera-flash frame plus shutter SFX. At about 0:18 a "ROCK COMET?" sticker slaps onto the asteroid with a bounce. Hold to 0:20. |
+| S7 | 0:20-0:25 | 5 s | Image 1 = Pebble | "Wide space view: a dotted white elliptical orbit loops around a glowing cartoon Sun, with the lumpy grey asteroid on the orbit. A small chip has just broken off: Pebble from Image 1 tumbles away from the asteroid, eyes wide, among a trail of other tiny rocks following the dotted orbit." | Slow zoom-in 100% to 112% towards Pebble while tracking him slightly (keyframed pan). "Tink" SFX at about 0:22. Optionally rotate Pebble a little if he can be masked. |
+| S8 | 0:25-0:28 | 3 s | Image 1 = Pebble | "Planet Earth fills the bottom of the frame, a curved blue limb with a glowing atmosphere. Pebble from Image 1 dives head-first towards it, glowing red-orange at the front turning yellow, a fiery tail behind him and white speed lines all around. A small cartoon speedometer in the corner with its needle pinned at max." | Fast zoom-in 100% to 130% over 3 s, continuous light shake (speed feel), red-to-yellow colour glow pulse. Needle "clack" SFX at about 0:26. |
+| S9 | 0:28-0:32 | 4 s | Image 1 = Bulby | "Low-angle view from the ground of a deep purple night sky over cartoon rooftops: one bright yellow meteor streak and a bigger, brighter fireball cross the sky. Bulby from Image 1, in pyjamas, stands on a rooftop at the lower right, gasping with delight, bulb glowing." | Slow tilt-up feel (pan the image downward 6%). Add an animated yellow streak overlay crossing at about 0:29 and a brighter fireball overlay at about 0:30 with a short glow flash. |
+| S10 | 0:32-0:37 | 5 s | none needed (text2image is fine) | "Wide night landscape: a dark purple rolling hill in the foreground, a thin crescent Moon low over the hill with a cute cartoon face waving goodbye, and a deep indigo starry sky above with a few yellow shooting-star streaks." | Hold, with the crescent-Moon layer (cut out in the editor, or use a mask) sliding down behind the hill over 2 s. Darken the sky with a 0% to 25% black overlay. Add extra streak overlays as it darkens. Counter text ticks 40 to 50. |
+| S11 | 0:37-0:43 | 6 s | Image 1 = Bulby, Image 2 = orange character | "Bulby from Image 1 and the orange character from Image 2 lie side by side on a picnic blanket on a grassy hill at night, looking up and smiling. Above them, many yellow shooting-star streaks rain across a deep purple and indigo starry sky; the upper half of the image is open starry sky with one streak crossing it." | Slow pan upward from the characters to the open sky over 6 s, so the last frame is just purple sky and a streak, matching S1's sky for the loop. Several thin streak overlays; one tiny streak "winks" (a quick scale pop) at about 0:40. |
+
+### Cover (Concept A, from thumbnail.md), image2image, 9:16, 2K, Image 1 = Bulby
+Use thumbnail.md's Concept A prompt word for word, with this line added at the start: "Bulby is the character in Image 1; keep his design exactly." The overlay text "UP TO 120/HR" is added in the editor (orange-gold, thick dark outline), as thumbnail.md specifies.
+
+### Editor assembly guide (CapCut or similar)
+
+1. **Project:** 9:16, 1080x1920, 30 fps. Import S1-S11, the cover, and the voiceover.
+2. **Order and timing:** put S1-S11 on the main track at the times in the table above (2, 5, 3, 4, 1, 5, 5, 3, 4, 5, 6 s = 43 s). Use straight cuts. The only transition effect is the white flash on S1 and S6.
+3. **Motion:** apply the "Editor motion" column with keyframes on scale and position. CapCut's built-in "Zoom in", "Shake" and "Pan" animations work as a quick substitute. Keep every still at least 105% scale so moves never show the edge. Streak overlays: search CapCut's stickers/effects for "shooting star" or "meteor", or draw a yellow line shape with a glow and keyframe it across.
+4. **Captions:** add the on-screen text from script.md's "On-screen text" column, exactly as written, in the top third of the frame. Heavy rounded sans, orange-gold fill (#FFB020-ish), thick dark indigo/black outline, slight shadow.
+   - 0:00-0:02 SHOOTING STARS FROM AN ASTEROID?! (on screen from frame 1)
+   - 0:02-0:07 UP TO 120 / HOUR, then NOT A COMET
+   - 0:07-0:10 3200 PHAETHON
+   - 0:10-0:14 GEMINIDS = ASTEROID (plus MOST SHOWERS / GEMINIDS over each half)
+   - 0:14-0:15 ?!
+   - 0:15-0:20 TAIL OF GLOWING SODIUM (ESA SOHO), "ROCK COMET"
+   - 0:20-0:25 1 ORBIT = 1.4 YEARS
+   - 0:25-0:28 33.8 KM/S (21 MI/S)
+   - 0:28-0:32 OFTEN YELLOW · LOTS OF FIREBALLS
+   - 0:32-0:37 40-50 / HOUR (DARK SKIES) · MOON SETS EARLY
+   - 0:37-0:43 PEAK: NIGHT OF DEC 13-14 · AFTER MIDNIGHT · @XplaneTV
+
+   Optional: CapCut "Auto captions" for word-by-word subtitles of the voiceover in the lower-middle area, above the Shorts UI. Check every number in them by hand.
+5. **Voiceover (pick one):**
+   - **Recorded:** read the "Spoken line" column of script.md briskly (about 160 wpm, 42 s). Record Bulby's "Wait. An asteroid?" in a higher, squeakier voice, or pitch it up +4 semitones in the editor.
+   - **Text-to-speech:** CapCut "Text to speech" with a friendly, upbeat English voice for the narrator, and a higher cartoon voice (or pitch-up) for Bulby's line. Speed it to about 1.1x if needed to fit 42 s.
+   - Either way, line each sentence up with the still times above. Trim stills, not the voice.
+6. **Sound effects:** whoosh (S1, S2 and the streaks), stamp thunk (S2), pop (S4), electric buzz (S5), camera shutter (S6), tink (S7), rising roar plus clack (S8), sizzle and fireball whoosh (S9), soft "whoop" (S10), crickets (S11).
+7. **Music:** one light, curious, playful bed under the whole Short (YouTube Audio Library or CapCut's commercial-safe library). Keep it -18 to -20 dB under the voice, duck it further under speech, and end it so the last second loops cleanly into the first.
+8. **Loop check:** the last frame (S11's open purple sky with a streak) should cut cleanly into S1. Play the Short on repeat and check the join.
+9. **Export:** 1080x1920, 30 fps, high bitrate. Set the cover in YouTube's Shorts cover picker, or upload it if available. Check the number caption at phone size.
+
+---
+
+## Full-video routes (kept from the first plan)
+
 ## Credits (quoted 2026-12-12 with openart_model_cost; nothing generated)
 
-**Total for the recommended route (Draft preview): 2,665 credits. Account balance: 1,574 credits (Starter plan). The balance does NOT cover this plan: it is 1,091 credits short.**
+**Total for the recommended full-video route (Draft preview): 2,665 credits. Account balance: 1,574 credits (Starter plan). The balance does NOT cover this plan: it is 1,091 credits short.**
 
 | Item | Model / mode | Config | Credits |
 |------|--------------|--------|---------|
