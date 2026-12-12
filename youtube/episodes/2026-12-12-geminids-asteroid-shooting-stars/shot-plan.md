@@ -1,6 +1,6 @@
 # Shot plan: Geminids Short (2026-12-12)
 
-**Generation status: only the animated-stills route is approved (cap 255 credits). 2 character sheets have been generated for 30 credits, and the stills are on hold. No video has been generated. See "Result links" at the end.**
+**Generation status: only the animated-stills route is approved (cap 255 credits). All 14 images (2 sheets, 11 stills, 1 cover) are generated, for 210 credits. No video has been generated. See "Result links" at the end.**
 
 ## Route: animated stills (recommended for budget)
 
@@ -203,7 +203,19 @@ The animated-stills route was approved via the coordinator: 225-credit budget, 2
 | Ref 1: Bulby sheet | Completed, 1600x2848, not yet visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/02179707326491912014becacfaf8a37949eaec3c81397560bf5d_0_1797073274110_7697f7d4.jpeg | 15 |
 | Ref 2: Pebble sheet | Completed, 1600x2848, not yet visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797073264919f6062c0432612ee8d02c106a4a4450104e04d2_0_1797073272046_58c38545.jpeg | 15 |
 | Ref 3: orange character sheet | Dropped (S11 describes it in words) | - | 0 |
-| S1-S11 stills | Not generated yet: on hold until the two sheets are checked | - | 0 |
-| Cover (Concept A) | Not generated yet: on hold until the two sheets are checked | - | 0 |
+| S1 (0:00-0:02) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797073547640c4d1375e87394ab549407fb4b34ce52e43fdf9_0_1797073574405_782fe73b.jpeg | 15 |
+| S2 (0:02-0:07) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/02179707354897536582de0ab192f8b1710090b8a2fff5cc4fd0b_0_1797073557336_f4e8b98e.jpeg | 15 |
+| S3 (0:07-0:10) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797073550655a25d9fd8bbdfc574a90b55d3ae211a62af754a_0_1797073576292_f5c192ba.jpeg | 15 |
+| S4 (0:10-0:14) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/0217970735516487701a42f23cc3d37ac47a8e8735f343a7998a1_0_1797073580342_ad950e09.jpeg | 15 |
+| S5 (0:14-0:15) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797073758752682bfa727eaa8ae907bb4f408e14b63d7655c7_0_1797073779512_8834d4e2.jpeg | 15 |
+| S6 (0:15-0:20) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/0217970737606748fef509893d762bd38fa7b39384b5467a5db89_0_1797073784790_099d4a59.jpeg | 15 |
+| S7 (0:20-0:25) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/02179707376188449d9e4e345fff0a9cbe1dfa11f8e7ca02dba30_0_1797073785575_39ee4d40.jpeg | 15 |
+| S8 (0:25-0:28) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797073763849fd3ae808d5ba084b55a7f9e1600032cd523e05_0_1797073789727_f015dbaa.jpeg | 15 |
+| S9 (0:28-0:32) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797074029757f419ea1e39f9dd10a4a699a297e9c9a1daa794_0_1797074057975_abcb1965.jpeg | 15 |
+| S10 (0:32-0:37) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797074031942d3ceb3d471ce278cd568773b7d71d639e54fc7_0_1797074049412_1c060575.jpeg | 15 |
+| S11 (0:37-0:43) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797074032664d82d61e1341a38f1d55b18f5893f198b264a70_0_1797074062551_0fce631a.jpeg | 15 |
+| Cover (Concept A) | Completed, 1600x2848, not visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/02179707403354430d072d337ea6fcc7bbfbe2f0c485be219b31f_0_1797074059512_b38b137b.jpeg | 15 |
 
-Spent so far: 30 credits, matching the quote (balance went from 1,574 to 1,544).
+Credits spent: 210 in total, matching the quote of 15 per image. That is 30 for the sheets and 180 for the stills and cover. The balance went from 1,574 to 1,364. No re-runs were made. The stills have not been visually checked, because this session cannot reach cdn.openart.ai, so a person needs to review them. Up to 2 re-runs (30 credits) remain within the 255 cap.
+
+The two sheets were checked by the coordinator (Bulby: yellow bulb with stick limbs and blue striped pyjamas; Pebble: grey rock with gold flecks, big eyes and orange rim light). S2 and S10 have no characters, so they were made with text2image. Images 1-11 and the cover used a single sheet as Image 1: the Bulby sheet for S1, S5, S9, S11 and the cover, and the Pebble sheet for S3, S4, S6, S7 and S8.

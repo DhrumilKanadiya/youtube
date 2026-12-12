@@ -67,7 +67,9 @@ def fetch(src, base, tmp, i):
     if src.startswith(("http://", "https://")):
         dst = os.path.join(tmp, f"img{i:03d}{os.path.splitext(src.split('?')[0])[1] or '.jpg'}")
         try:
-            urllib.request.urlretrieve(src, dst)
+            req = urllib.request.Request(src, headers={"User-Agent": "Mozilla/5.0 (assemble.py)"})
+            with urllib.request.urlopen(req, timeout=60) as r, open(dst, "wb") as f:
+                shutil.copyfileobj(r, f)
         except Exception as e:  # network policy may block image hosts
             sys.exit(f"Could not download scene {i + 1} image ({src}): {e}\n"
                      "Download it yourself and point 'image' at the local file.")
