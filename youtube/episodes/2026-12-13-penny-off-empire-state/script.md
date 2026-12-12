@@ -63,8 +63,8 @@ Spoken word count: about 98 words in 40 s (about 147 wpm, comfortable for word-p
 [VISUAL: Close-up of a plain navy baseball cap (no logo) on a studio table, under soft top light. The penny drops lightly onto the brim, makes one tiny bounce and settles flat. Locked-off camera with a subtle push-in. No person, no head.]
 
 ### Shot 7 | 0:29-0:34 (5 s) | TWIST (the real-life test)
-**VO:** "MythBusters found updrafts push it back onto the building's lower roofs."
-**Captions:** MYTHBUSTERS / FOUND / UPDRAFTS / PUSH IT BACK / ONTO THE / LOWER ROOFS
+**VO:** "MythBusters found updrafts and lower roofs keep it off the street."
+**Captions:** MYTHBUSTERS / FOUND / UPDRAFTS / AND LOWER ROOFS / KEEP IT OFF / THE STREET
 [VISUAL: The penny lying on a flat, weathered stone setback roof of an Art Deco skyscraper. Faint dust motes drift upward in a soft swirl of air. The camera slowly cranes up and back, revealing the tall stone facade rising above. Golden hour light, no people, no signage.]
 
 ### Shot 8 | 0:34-0:40 (6 s) | SAFETY LINE + CTA
