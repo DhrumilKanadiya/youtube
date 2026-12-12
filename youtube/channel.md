@@ -1,5 +1,7 @@
 # Channel profile (every agent reads this first)
 
+**Main goal:** go viral, with every video (Shorts and long-form) aiming for 1,000,000+ views. Every decision — topic, hook, thumbnail, title, length — should be judged by "will a stranger click, watch to the end and share this?"
+
 - Channel ID: UCCJAzdh0nqqocF3XerQCU_Q (https://www.youtube.com/channel/UCCJAzdh0nqqocF3XerQCU_Q)
 - Channel name: Xplane
 - Handle: @XplaneTV
@@ -11,8 +13,8 @@
 - Tone & style: friendly, simple, curious; animated cartoon look — stick figures and cute characters (lightbulb "Bulby", orange character), bold thumbnail text
 - Languages: English and Hindi (make both versions where possible)
 - Long-form length target (minutes): 5-8
-- Shorts: new Shorts every week (target 2-3 per week)
-- Upload cadence: 1 long video / week + weekly Shorts
+- Shorts: 1 new Short every day
+- Upload cadence: 1 Short every day + 1 long video every 3 days
 - Competitor / inspiration channels:
 - Topics to avoid:
 - Brand colours / thumbnail style: deep purple/indigo starry background with orange-gold accents; logo is a half-purple, half-orange brain
