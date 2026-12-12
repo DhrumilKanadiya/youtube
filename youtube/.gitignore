@@ -1,0 +1,3 @@
+render/
+*.wav
+__pycache__/
