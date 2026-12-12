@@ -12,18 +12,19 @@ edit.json format (paths are relative to the edit.json file):
 {
   "output": "render/short.mp4",
   "aspect": "9:16",                    # or "16:9"
-  "caption_style": "kinetic-pop",      # kinetic-pop | karaoke-bold | clean-bottom | none
+  "caption_style": "kinetic-pop",      # word-pop | kinetic-pop | karaoke-bold | clean-bottom | none
   "voice": "am_puck", "speed": 1.1,    # Kokoro voice + speed; "tts": false to skip voice
   "music": null, "music_volume": 0.12, # optional background track (mp3/wav)
   "scenes": [
-    {"image": "stills/s01.jpg", "text": "Spoken line.", "duration": 4.0,
+    {"image": "stills/s01.jpg", "text": "Spoken line.", "duration": 4.0,   # or "clip": "clips/c01.mp4"
      "motion": "zoom_in", "caption": "optional on-screen text override",
      "voice": "optional per-scene voice", "speed": 1.2,
      "title": "BIG LABEL IN THE TOP THIRD (optional, use \\N for a line break)"}
   ]
 }
 motion: zoom_in | zoom_out | pan_left | pan_right | shake | still
-A scene lasts max(duration, its voiceover length + pad).
+A scene lasts max(duration, its voiceover length + pad). A "clip" scene uses the video instead of a
+still (its own audio is dropped, it is cropped to fill, slowed down if it is shorter than the scene).
 
 Caption timing, word weighting and the ASS styles are adapted from
 youtube-automation-agent (MIT License, (c) 2025 YouTube Automation Agent
@@ -51,6 +52,9 @@ CAPTION_STYLES = {
     "karaoke-bold": dict(words=4, upper=True, size9=74, size16=58, primary="&H00F2F5F8",
                          highlight="&H00E8FF52", outline_c="&H00000000", back="&H9610131A",
                          border=3, outline=8, shadow=0, mv9=320, mv16=90, pop=False),
+    "word-pop": dict(words=2, upper=False, size9=86, size16=66, primary="&H00FFFFFF",
+                     highlight="&H00FFFFFF", outline_c="&H00202020", back="&H96000000",
+                     border=1, outline=2, shadow=5, mv9=560, mv16=150, pop=False),
     "clean-bottom": dict(words=7, upper=False, size9=54, size16=48, primary="&H00FFFFFF",
                          highlight="&H00FFFFFF", outline_c="&H00000000", back="&H80000000",
                          border=1, outline=3, shadow=1, mv9=220, mv16=64, pop=False),
@@ -197,7 +201,7 @@ def main():
     try:
         audio, spans, titles, segs, t = [], [], [], [], 0.0
         for i, sc in enumerate(cfg["scenes"]):
-            img = fetch(sc["image"], base, tmp, i)
+            img = fetch(sc["clip"] if sc.get("clip") else sc["image"], base, tmp, i)
             text = sc.get("text", "").strip()
             voice = None
             if use_tts and text:
@@ -216,8 +220,16 @@ def main():
             if sc.get("title"):
                 titles.append((sc["title"], t, t + dur))
             seg = os.path.join(tmp, f"seg{i:03d}.mp4")
-            run(["ffmpeg", "-y", "-loop", "1", "-i", img, "-vf", motion_filter(sc.get("motion", "zoom_in"), frames, w, h),
-                 "-frames:v", str(frames), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", seg])
+            if sc.get("clip"):
+                src_len = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", img]).stdout)
+                stretch = max(1.0, dur / max(0.1, src_len))
+                vf = (f"setpts={stretch:.4f}*PTS,scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
+                      f"fps={FPS},setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration=2")
+                run(["ffmpeg", "-y", "-i", img, "-an", "-vf", vf, "-frames:v", str(frames), "-c:v", "libx264",
+                     "-preset", "veryfast", "-crf", "18", seg])
+            else:
+                run(["ffmpeg", "-y", "-loop", "1", "-i", img, "-vf", motion_filter(sc.get("motion", "zoom_in"), frames, w, h),
+                     "-frames:v", str(frames), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", seg])
             segs.append(seg)
             t += dur
             print(f"scene {i + 1}/{len(cfg['scenes'])}: {dur:.2f}s", flush=True)

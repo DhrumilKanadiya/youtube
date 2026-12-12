@@ -10,12 +10,14 @@
 - Example topics already on the channel: "30 days trapped in an airport", deep-sea diving depth & pressure, "Why you sound weird" (hearing your own recorded voice), "Bulby & Ma: The Glow Adventure" (character story)
 - Size (Dec 2026): 3 subscribers, 13 videos — early stage, so favour Shorts-friendly, high-curiosity topics that the algorithm can push to new viewers
 - Target audience: broad — anyone scrolling Shorts/YouTube; must hook a stranger in 2 seconds
-- Tone & style: friendly, simple, curious; animated cartoon look — stick figures and cute characters (lightbulb "Bulby", orange character), bold thumbnail text
+- Tone & style (from Dec 13, 2026): PHOTOREALISTIC 3D-render look, like Angelo Motion: one hero object per shot, soft studio lighting, shallow depth of field, close-ups, smooth camera moves. Curious, slightly dramatic narration. Earlier videos were cute cartoons (Bulby, Pebble); new videos use the 3D look.
+- Captions: 1-2 words at a time, white bold with soft shadow, lower-middle of frame, no colour highlight (caption_style "word-pop").
+- Production route: full AI video (photoreal still -> image-to-video clip per shot), narration and captions added in tools/assemble.py.
 - Language: English only (no Hindi)
 - Long-form length target (minutes): 5-8
 - Shorts: 1 new Short every day
 - Upload cadence: 1 Short every day + 1 long video every 3 days
 - Competitor / inspiration channels:
 - Topics to avoid:
-- Brand colours / thumbnail style: deep purple/indigo starry background with orange-gold accents; logo is a half-purple, half-orange brain
+- Brand colours / thumbnail style: deep purple/indigo starry background with orange-gold accents; logo is a half-purple, half-orange brain Thumbnails/covers for the 3D style: one photoreal hero object, 1-3 white words.
 - OpenArt project + folder for generated media: project "Personal Project" (id PT28NFF51Yd5OvTjQwkb); one folder per video named "Xplane - <video>". Geminids Short folder id G11AHqgk94BzVqx34XqF.
