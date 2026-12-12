@@ -54,7 +54,7 @@ CAPTION_STYLES = {
                          border=3, outline=8, shadow=0, mv9=320, mv16=90, pop=False),
     "word-pop": dict(words=2, upper=False, size9=86, size16=66, primary="&H00FFFFFF",
                      highlight="&H00FFFFFF", outline_c="&H00202020", back="&H96000000",
-                     border=1, outline=2, shadow=5, mv9=560, mv16=150, pop=False),
+                     border=1, outline=4, shadow=5, mv9=430, mv16=150, pop=False),
     "clean-bottom": dict(words=7, upper=False, size9=54, size16=48, primary="&H00FFFFFF",
                          highlight="&H00FFFFFF", outline_c="&H00000000", back="&H80000000",
                          border=1, outline=3, shadow=1, mv9=220, mv16=64, pop=False),
@@ -139,8 +139,8 @@ def build_ass(spans, style_id, width, height, titles=()):
         "MarginR, MarginV, Encoding",
         f"Style: Default,DejaVu Sans,{size},{st['primary']},{st['highlight']},{st['outline_c']},{st['back']},-1,0,0,0,"
         f"100,100,0,0,{st['border']},{st['outline']},{st['shadow']},2,{mh},{mh},{mv},1",
-        f"Style: Title,DejaVu Sans,{int(size * 0.85)},&H0030B4FF,&H0030B4FF,&H00200A2E,&H00000000,-1,0,0,0,"
-        f"100,100,0,0,1,{max(6, st['outline'])},3,8,{mh},{mh},{int(height * 0.12)},1",
+        f"Style: Title,DejaVu Sans,{int(size * 0.85)},&H0030B4FF,&H0030B4FF,&H30140814,&H00000000,-1,0,0,0,"
+        f"100,100,0,0,3,14,0,8,{mh},{mh},{int(height * 0.12)},1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
     for text, s, e in titles:
