@@ -1,6 +1,6 @@
 # Shot plan: Geminids Short (2026-12-12)
 
-**Generation status: NOT approved. Nothing has been generated, uploaded or charged.**
+**Generation status: only the animated-stills route is approved (cap 255 credits). 2 character sheets have been generated for 30 credits, and the stills are on hold. No video has been generated. See "Result links" at the end.**
 
 ## Route: animated stills (recommended for budget)
 
@@ -102,7 +102,7 @@ Other quotes, same 20 s + 23 s split, 9:16, audio on:
 - Pricing / top-up link from OpenArt: https://openart.ai/pricing?utm_source=mcp
 - No 9:16 resize is needed. The Short is generated natively in 9:16.
 
-**Generation status: NOT approved. Nothing has been generated, uploaded or charged.**
+**Generation status (full-video routes): NOT approved. No video has been generated.**
 **Where to save:** channel.md leaves "OpenArt project + folder" blank. Fill it in before anything is generated.
 
 ---
@@ -196,4 +196,14 @@ Note on Image 4 in Segment B: taking a frame from Segment A needs the Segment A 
 
 ## Result links
 
-None. Generation not approved; nothing generated.
+The animated-stills route was approved via the coordinator: 225-credit budget, 255 hard cap, images only. Results are saved in OpenArt project "Personal Project", folder "Xplane - Geminids Short".
+
+| Item | Status | Link | Credits |
+|------|--------|------|---------|
+| Ref 1: Bulby sheet | Completed, 1600x2848, not yet visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/02179707326491912014becacfaf8a37949eaec3c81397560bf5d_0_1797073274110_7697f7d4.jpeg | 15 |
+| Ref 2: Pebble sheet | Completed, 1600x2848, not yet visually checked | https://cdn.openart.ai/openart-ai/production/2026-12/create-image/yU4PTTh2MkaQTJw9r8vq/021797073264919f6062c0432612ee8d02c106a4a4450104e04d2_0_1797073272046_58c38545.jpeg | 15 |
+| Ref 3: orange character sheet | Dropped (S11 describes it in words) | - | 0 |
+| S1-S11 stills | Not generated yet: on hold until the two sheets are checked | - | 0 |
+| Cover (Concept A) | Not generated yet: on hold until the two sheets are checked | - | 0 |
+
+Spent so far: 30 credits, matching the quote (balance went from 1,574 to 1,544).
