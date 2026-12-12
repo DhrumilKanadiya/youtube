@@ -18,7 +18,8 @@ edit.json format (paths are relative to the edit.json file):
   "scenes": [
     {"image": "stills/s01.jpg", "text": "Spoken line.", "duration": 4.0,
      "motion": "zoom_in", "caption": "optional on-screen text override",
-     "voice": "optional per-scene voice", "speed": 1.2}
+     "voice": "optional per-scene voice", "speed": 1.2,
+     "title": "BIG LABEL IN THE TOP THIRD (optional, use \\N for a line break)"}
   ]
 }
 motion: zoom_in | zoom_out | pan_left | pan_right | shake | still
@@ -44,7 +45,7 @@ SR = 24000
 VOICE_PAD = 0.35  # seconds of air after each spoken line
 
 CAPTION_STYLES = {
-    "kinetic-pop": dict(words=3, upper=True, size9=82, size16=64, primary="&H00FFFFFF",
+    "kinetic-pop": dict(words=3, upper=True, size9=72, size16=60, primary="&H00FFFFFF",
                         highlight="&H004DE1FF", outline_c="&H00000000", back="&H64000000",
                         border=1, outline=6, shadow=2, mv9=340, mv16=95, pop=True),
     "karaoke-bold": dict(words=4, upper=True, size9=74, size16=58, primary="&H00F2F5F8",
@@ -122,25 +123,32 @@ def timed_words(spans):
     return out
 
 
-def build_ass(spans, style_id, width, height):
+def build_ass(spans, style_id, width, height, titles=()):
     st = CAPTION_STYLES[style_id]
     vertical = height >= width
     size, mv, mh = (st["size9"], st["mv9"], 64) if vertical else (st["size16"], st["mv16"], 110)
     lines = [
-        "[Script Info]", "ScriptType: v4.00+", "WrapStyle: 2", "ScaledBorderAndShadow: yes",
+        "[Script Info]", "ScriptType: v4.00+", "WrapStyle: 0", "ScaledBorderAndShadow: yes",
         f"PlayResX: {width}", f"PlayResY: {height}", "", "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
         "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, "
         "MarginR, MarginV, Encoding",
         f"Style: Default,DejaVu Sans,{size},{st['primary']},{st['highlight']},{st['outline_c']},{st['back']},-1,0,0,0,"
         f"100,100,0,0,{st['border']},{st['outline']},{st['shadow']},2,{mh},{mh},{mv},1",
+        f"Style: Title,DejaVu Sans,{int(size * 0.85)},&H0030B4FF,&H0030B4FF,&H00200A2E,&H00000000,-1,0,0,0,"
+        f"100,100,0,0,1,{max(6, st['outline'])},3,8,{mh},{mh},{int(height * 0.12)},1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
-    words = timed_words(spans)
+    for text, s, e in titles:
+        t = esc(text).replace("\\\\N", "\\N")
+        lines.append(f"Dialogue: 1,{ass_ts(s)},{ass_ts(e)},Title,,0,0,0,,{{\\fad(120,80)\\fscx80\\fscy80\\t(0,140,\\fscx100\\fscy100)}}{t}")
     n = st["words"]
     highlight = st["highlight"] != st["primary"]
-    for i in range(0, len(words), n):
-        chunk = words[i:i + n]
+    chunks = []
+    for span in spans:  # chunk per scene so a caption never runs across a cut
+        words = timed_words([span])
+        chunks += [words[i:i + n] for i in range(0, len(words), n)]
+    for chunk in chunks:
         tok = [esc(w.upper() if st["upper"] else w) for w, _, _ in chunk]
         if not highlight:
             lines.append(f"Dialogue: 0,{ass_ts(chunk[0][1])},{ass_ts(chunk[-1][2])},Default,,0,0,0,,{' '.join(tok)}")
@@ -187,7 +195,7 @@ def main():
 
     tmp = tempfile.mkdtemp(prefix="assemble-")
     try:
-        audio, spans, segs, t = [], [], [], 0.0
+        audio, spans, titles, segs, t = [], [], [], [], 0.0
         for i, sc in enumerate(cfg["scenes"]):
             img = fetch(sc["image"], base, tmp, i)
             text = sc.get("text", "").strip()
@@ -205,6 +213,8 @@ def main():
             cap = sc.get("caption", text)
             if cap:
                 spans.append((cap, t, t + (spoken if spoken else dur * 0.95)))
+            if sc.get("title"):
+                titles.append((sc["title"], t, t + dur))
             seg = os.path.join(tmp, f"seg{i:03d}.mp4")
             run(["ffmpeg", "-y", "-loop", "1", "-i", img, "-vf", motion_filter(sc.get("motion", "zoom_in"), frames, w, h),
                  "-frames:v", str(frames), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", seg])
@@ -220,9 +230,10 @@ def main():
         sf.write(narr, np.concatenate(audio), SR)
 
         vf = "null"
-        if style != "none" and spans:
+        if (style != "none" and spans) or titles:
             ass = os.path.join(tmp, "captions.ass")
-            open(ass, "w").write(build_ass(spans, style, w, h))
+            open(ass, "w").write(build_ass(spans if style != "none" else [], style if style != "none" else "clean-bottom",
+                                           w, h, titles))
             shutil.copy(ass, os.path.splitext(out)[0] + ".ass")
             vf = f"ass='{ass}'"
 
@@ -239,6 +250,16 @@ def main():
                 "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out]
         run(cmd)
+        # loudnorm in one pass lands short of target on short videos; measure and correct the gain
+        meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", out, "-af", "loudnorm=print_format=json", "-f", "null", "-"],
+                              capture_output=True, text=True).stderr
+        lufs = float(json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])["input_i"])
+        if abs(lufs + 14) > 0.5:
+            fixed = out + ".tmp.mp4"
+            run(["ffmpeg", "-y", "-i", out, "-c:v", "copy", "-af",
+                 f"volume={-14 - lufs:.2f}dB,alimiter=limit=0.84:level=false", "-c:a", "aac", "-b:a", "192k",
+                 "-movflags", "+faststart", fixed])
+            os.replace(fixed, out)
         print(f"Done: {out} ({t:.1f}s, {w}x{h})")
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

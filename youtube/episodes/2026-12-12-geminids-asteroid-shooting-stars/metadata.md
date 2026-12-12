@@ -1,7 +1,7 @@
 # Metadata: Geminids Short (2026-12-12)
 
 **Format:** one YouTube Short, 9:16, about 43 s, English. No chapters, because Shorts don't show them.
-**Cover frame (thumbnail.md, recommended):** Concept A, "Bulby sees it", overlay text **UP TO 120/HR**
+**Cover frame (thumbnail.md, recommended):** Concept A, "Bulby sees it", overlay text **120/HR**
 **Main keyword:** Geminid meteor shower (secondary: meteor shower tonight, shooting stars, asteroid 3200 Phaethon)
 **Sources:** every claim here comes from the numbered key facts in research.md (F1-F7), the same ones script.md uses.
 
@@ -17,7 +17,7 @@
 | 4 | Geminid Meteor Shower: It's Not a Comet | 39 | Good for search, weaker as a hook. |
 | 5 | Watch an Asteroid Burn Up This Weekend | 38 | The peak is Sunday night into Monday, so "this weekend" is only half right. |
 
-**Why #1:** it has the search term people use this week ("Geminids") and the exact peak date, so it stays correct whether someone sees it on Dec 12, 13 or 14. "An asteroid rains on you" is the twist and direct address that won the hook test. It pairs with the cover (**UP TO 120/HR**) without repeating it. The title says *what* and *when*, and the cover says *how many*. Neither one repeats "asteroid" or "120".
+**Why #1:** it has the search term people use this week ("Geminids") and the exact peak date, so it stays correct whether someone sees it on Dec 12, 13 or 14. "An asteroid rains on you" is the twist and direct address that won the hook test. It pairs with the cover (**120/HR**) without repeating it. The title says *what* and *when*, and the cover says *how many*. Neither one repeats "asteroid" or "120".
 
 **A/B alternate (if Studio's title test is available for Shorts):** #2, paired with cover Concept B ("I'M A ROCK!"), to match script.md's runner-up hook.
 
@@ -27,13 +27,13 @@
 
 ```
 The Geminid meteor shower peaks the night of December 13-14, 2026, and its shooting stars don't come from a comet. They come from an asteroid.
-Up to 120 an hour under perfect skies. Here's where every one of them comes from.
+120 an hour under ideal skies. Here's where every one of them comes from.
 
-Most meteor showers come from comets. The Geminids come from asteroid 3200 Phaethon, a strange "rock comet" that ESA's SOHO spacecraft caught with a tail of glowing sodium. Follow Pebble, one little rock knocked off Phaethon, as he loops the Sun and hits our sky at about 34 km a second (33.8 km/s, 21 mi/s). He ends as a bright, often yellow streak. Geminids are known for fireballs.
+Most meteor showers come from comets. The Geminids come from asteroid 3200 Phaethon, a strange "rock comet" that the SOHO spacecraft caught with a tail of glowing sodium. Follow Pebble, one little rock knocked off Phaethon, as he loops the Sun and hits our sky at about 35 km a second (22 mi/s). He ends as a bright, often yellow streak.
 
 How to watch:
 - Peak: night of Dec 13-14, 2026 (NASA's predicted maximum is about 05:44 UTC on Dec 14)
-- Expect 40-50 meteors an hour under dark skies, and up to 120 in perfect conditions
+- Expect 50 or more meteors an hour under dark skies, and around 120 in ideal conditions (NASA's updated estimate is about 150)
 - The thin crescent Moon sets early this year, so the sky stays dark
 - Go somewhere dark, let your eyes adjust, lie back and look up
 
@@ -42,7 +42,7 @@ Sources:
 - NASA Watch the Skies blog: https://www.nasa.gov/blogs/watch-the-skies/2024/12/12/its-an-asteroid-its-a-comet-its-the-geminids-meteor-shower
 - EarthSky, Geminid guide: https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/
 - EarthSky, rock comet 3200 Phaethon: https://earthsky.org/astronomy-essentials/rock-comet-3200-phaethon-geminid-meteor-shower/
-- ESA, SOHO chases asteroid's tail: https://www.esa.int/Science_Exploration/Space_Science/SOHO_chases_asteroid_s_tail
+- EarthSky, Geminid meteor shower guide: https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/
 - Space.com, Geminids 2026: https://space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026
 - Fox 5 NY, December 2026 meteor showers: https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more
 - Futura-Sciences: https://www.futura-sciences.com/en/?p=904128
@@ -63,7 +63,7 @@ Notes:
 
 ## Tags (14)
 
-Geminids, Geminid meteor shower, Geminids 2026, meteor shower tonight, meteor shower December 2026, shooting stars, 3200 Phaethon, asteroid Phaethon, rock comet, where do shooting stars come from, fireballs, stargazing, space facts, Xplane
+Geminids, Geminid meteor shower, Geminids 2026, meteor shower tonight, meteor shower December 2026, shooting stars, 3200 Phaethon, asteroid Phaethon, rock comet, where do shooting stars come from, stargazing, space facts, Xplane
 
 ## Hashtags (3)
 
@@ -96,7 +96,7 @@ The episode is a single Short, so the title above is the Short's title. Caption 
 ## Best upload time
 
 - **Upload today, Saturday Dec 12, 2026, as early as you can. The latest is late morning on Sunday Dec 13.**
-- Why: the hook says "Before you sleep on December 13, look up". It works from the day before up to the evening of the 13th, when searches for "meteor shower tonight" peak. Shorts usually take 24-48 hours to get going, so posting on the 12th gives the algorithm a day before the peak night (Sunday Dec 13 into Monday Dec 14; NASA's maximum is about 05:44 UTC on Dec 14).
+- Why: the hook says "Before you sleep on December 13, look up". It works from the day before up to the evening of the 13th, when searches for "meteor shower tonight" peak. Shorts usually take 24-48 hours to get going, so posting on the 12th gives the algorithm a day before the peak night (Sunday Dec 13 into Monday Dec 14).
 - If it's ready today, publish straight away rather than scheduling. Every hour before the peak counts more than a "best hour of day". If you schedule, aim for late afternoon in your main audience's time zone (for example about 16:00-17:00 US Eastern, which is 21:00-22:00 UTC), when after-school and after-work scrolling starts.
 - After Dec 14 the hook goes stale. If it misses the 13th, change the hook line or keep the Short for next year's Geminids (peak dates and Moon phase would need checking again).
 - **Blocker:** shot-plan.md says the video hasn't been generated yet. The plan costs 2,665 credits, and the balance is 1,574. The deadline above depends on that being sorted out today.
@@ -106,8 +106,8 @@ The episode is a single Short, so the title above is the Short's title. Caption 
 ## Upload checklist
 
 - [ ] **File:** final 9:16 MP4, 1080x1920, about 43 s (under 60 s, so it's treated as a Short). Segments A and B are joined, captions are burned in, @XplaneTV is on the last shot, and the loop from the last frame to frame 1 has been checked.
-- [ ] **Fact check before upload (script.md flags):** spot-check 120/hr, 40-50/hr, 33.8 km/s, 1.4 years and "after midnight" against the NASA and EarthSky pages. "After midnight" has no source attached, so confirm it or cut it from the last line and caption.
-- [ ] **Thumbnail / cover:** choose the Shorts cover frame in the mobile app (frame 1, Bulby at the window, matches Concept A). If a custom cover is supported, use Concept A with **UP TO 120/HR** after the phone-size and 1:1 crop checks.
+- [x] **Fact check:** PASS, see factcheck.md (rate, speed, SOHO wording corrected; "after midnight" confirmed by EarthSky and Space.com).
+- [ ] **Thumbnail / cover:** choose the Shorts cover frame in the mobile app (frame 1, Bulby at the window, matches Concept A). If a custom cover is supported, use Concept A with **120/HR** after the phone-size and 1:1 crop checks.
 - [ ] **Title:** "Geminids Peak Dec 13-14: An Asteroid Rains on You" (49 chars).
 - [ ] **Description:** paste the block above. Replace the related-video placeholder or delete that line.
 - [ ] **Chapters:** not used. Shorts don't show chapters, so the description has no timestamps.

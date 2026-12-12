@@ -1,0 +1,95 @@
+{
+  "output": "render/geminids-short.mp4",
+  "aspect": "9:16",
+  "caption_style": "kinetic-pop",
+  "voice": "am_puck",
+  "speed": 1.12,
+  "music": null,
+  "scenes": [
+    {
+      "image": "stills/s01.jpg",
+      "duration": 2.0,
+      "motion": "zoom_in",
+      "text": "Before you sleep on December thirteenth, look up:",
+      "caption": "Before you sleep on December 13, look up:",
+      "title": "SHOOTING STARS\\NFROM AN\\NASTEROID?!"
+    },
+    {
+      "image": "stills/s02.jpg",
+      "duration": 5.0,
+      "motion": "zoom_out",
+      "text": "you could see one hundred twenty shooting stars an hour, but they don't come from a comet. Why?",
+      "caption": "you could see 120 shooting stars an hour, but they don't come from a comet. Why?",
+      "title": "120 / HOUR\\N(IDEAL SKIES)"
+    },
+    {
+      "image": "stills/s03.jpg",
+      "duration": 3.0,
+      "motion": "zoom_in",
+      "text": "Meet Pebble. He lives on asteroid thirty-two hundred Phaethon.",
+      "caption": "Meet Pebble. He lives on asteroid 3200 Phaethon.",
+      "title": "3200 PHAETHON"
+    },
+    {
+      "image": "stills/s04.jpg",
+      "duration": 4.0,
+      "motion": "pan_right",
+      "text": "Most meteor showers come from comets. The Geminids? An asteroid.",
+      "title": "GEMINIDS =\\NASTEROID"
+    },
+    {
+      "image": "stills/s05.jpg",
+      "duration": 1.2,
+      "motion": "shake",
+      "text": "Wait. An asteroid?",
+      "voice": "af_heart",
+      "speed": 1.25,
+      "title": "?!"
+    },
+    {
+      "image": "stills/s06.jpg",
+      "duration": 4.0,
+      "motion": "zoom_in",
+      "text": "A weird one, with a glowing sodium tail. A rock comet.",
+      "title": "TAIL OF\\NGLOWING SODIUM\\N(SOHO)"
+    },
+    {
+      "image": "stills/s07.jpg",
+      "duration": 5.0,
+      "motion": "pan_left",
+      "text": "Bits break off as it circles the Sun... and one day, Pebble's knocked loose.",
+      "title": "1 ORBIT = 1.4 YEARS"
+    },
+    {
+      "image": "stills/s08.jpg",
+      "duration": 3.0,
+      "motion": "shake",
+      "text": "He hits our sky at about thirty-five kilometres a second,",
+      "caption": "He hits our sky at about 35 kilometres a second,",
+      "title": "35 KM/S\\N(22 MI/S)"
+    },
+    {
+      "image": "stills/s09.jpg",
+      "duration": 4.0,
+      "motion": "zoom_out",
+      "text": "and burns up in a bright, often yellow streak.",
+      "title": "OFTEN YELLOW"
+    },
+    {
+      "image": "stills/s10.jpg",
+      "duration": 5.0,
+      "motion": "pan_right",
+      "text": "Dark skies? Fifty or more an hour. And the crescent Moon sets early.",
+      "caption": "Dark skies? 50 or more an hour. And the crescent Moon sets early.",
+      "title": "50+ / HOUR\\N(DARK SKIES)\\NMOON SETS EARLY"
+    },
+    {
+      "image": "stills/s11.jpg",
+      "duration": 6.0,
+      "motion": "zoom_out",
+      "text": "Peak: December thirteenth to fourteenth, after midnight. Go wave bye to Pebble's cousins.",
+      "caption": "Peak: December 13 to 14, after midnight. Go wave bye to Pebble's cousins.",
+      "title": "PEAK: NIGHT OF\\NDEC 13-14\\NAFTER MIDNIGHT"
+    }
+  ]
+}
