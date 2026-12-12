@@ -32,7 +32,7 @@ The Geminid meteor shower peaks the night of December 13-14, 2026, and its shoot
 Most meteor showers come from comets. The Geminids come from asteroid 3200 Phaethon, a strange "rock comet" that the SOHO spacecraft caught with a tail of glowing sodium. Follow Pebble, one little rock knocked off Phaethon, as he loops the Sun and hits our sky at about 35 km a second (22 mi/s). He ends as a bright, often yellow streak.
 
 How to watch:
-- Peak: night of Dec 13-14, 2026 (NASA's predicted maximum is about 05:44 UTC on Dec 14)
+- Peak: night of Dec 13-14, 2026. Best after midnight, local time
 - Expect 50 or more meteors an hour under dark skies, and around 120 in ideal conditions (NASA's updated estimate is about 150)
 - The thin crescent Moon sets early this year, so the sky stays dark
 - Go somewhere dark, let your eyes adjust, lie back and look up
@@ -42,12 +42,7 @@ Sources:
 - NASA Watch the Skies blog: https://www.nasa.gov/blogs/watch-the-skies/2024/12/12/its-an-asteroid-its-a-comet-its-the-geminids-meteor-shower
 - EarthSky, Geminid guide: https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/
 - EarthSky, rock comet 3200 Phaethon: https://earthsky.org/astronomy-essentials/rock-comet-3200-phaethon-geminid-meteor-shower/
-- EarthSky, Geminid meteor shower guide: https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/
 - Space.com, Geminids 2026: https://space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026
-- Fox 5 NY, December 2026 meteor showers: https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more
-- Futura-Sciences: https://www.futura-sciences.com/en/?p=904128
-
-Watch next: [RELATED VIDEO PLACEHOLDER: link the Voyager 1 "phone call that takes a whole day" video once it's live]
 
 Xplane: big ideas, explained simply. Subscribe for a new Short every day: @XplaneTV
 
@@ -56,7 +51,7 @@ Xplane: big ideas, explained simply. Subscribe for a new Short every day: @Xplan
 
 Notes:
 - The first two lines carry the keyword ("Geminid meteor shower"), the date and the hook. They're what shows above "more".
-- The 05:44 UTC time is in the description only. The video doesn't give a time.
+- No exact peak time: sources disagree (factcheck.md).
 - "Go somewhere dark... look up" is general advice with no number in it. It makes no claim about where in the world the shower is visible (script.md flag 4).
 
 ---
