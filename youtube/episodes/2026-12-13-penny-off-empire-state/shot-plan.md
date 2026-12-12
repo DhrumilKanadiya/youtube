@@ -1,6 +1,6 @@
 # Shot plan: Can A Penny Dropped From The Empire State Building Kill You?
 
-**Status: PLAN ONLY. Generation is NOT approved. Nothing has been generated and no credits have been spent.**
+**Status: PLAN ONLY. Nothing has been generated and no credits have been spent.** On 2026-12-12 the coordinator relayed an owner approval for Stage 1 (8 stills, cap 200 credits), but the permission system denied the first generate call (shot 1 still). The stills need the owner's direct approval of the generate call before they can be made. The folder "Xplane - Penny Short" (hUPIcMGM1Ys4YRK8G0cv) already exists in project PT28NFF51Yd5OvTjQwkb and is empty.
 
 ## Credits (quoted 2026-12-12 with openart_model_cost, OpenArt Starter plan)
 
@@ -95,7 +95,7 @@
   The coin drops lightly onto the cap brim, makes one tiny bounce and settles flat. The camera is locked off with a subtle slow push-in. No person, no other objects, no text.
 
 ### Shot 7 | 0:29-0:34 | 5 s (render 6 s, trim) | 9:16 | TWIST (the real-life test)
-- **Covers VO:** "MythBusters found updrafts push it back onto the building's lower roofs."
+- **Covers VO:** "MythBusters found updrafts and lower roofs keep it off the street." (reworded by the fact-checker, same length)
 - **Still (Nano Banana 2, image2image, ref = still 1, 9:16, 1K, 20 cr):**
   Use the exact same coin as Image 1. Photorealistic 3D render: the coin lies flat on a weathered pale stone setback roof of an Art Deco skyscraper. Behind it, a tall limestone facade with vertical Art Deco piers rises out of focus. Golden-hour sun from the upper left as the warm key, a bright cool sky rim behind on the right. Faint dust motes in the air. Shallow depth of field. Vertical 9:16, coin in the lower-upper third and the facade rising above. No people, no signs, no logos, no text.
 - **Motion (Veo 3.1 Lite, 6 s, 720p, 9:16, no audio, 120 cr; fallback PixVerse V6 5 s 720p, 70 cr):**
