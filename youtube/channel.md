@@ -11,7 +11,7 @@
 - Size (Dec 2026): 3 subscribers, 13 videos — early stage, so favour Shorts-friendly, high-curiosity topics that the algorithm can push to new viewers
 - Target audience: broad — anyone scrolling Shorts/YouTube; must hook a stranger in 2 seconds
 - Tone & style: friendly, simple, curious; animated cartoon look — stick figures and cute characters (lightbulb "Bulby", orange character), bold thumbnail text
-- Languages: English and Hindi (make both versions where possible)
+- Language: English only (no Hindi)
 - Long-form length target (minutes): 5-8
 - Shorts: 1 new Short every day
 - Upload cadence: 1 Short every day + 1 long video every 3 days
