@@ -1,5 +1,6 @@
 # Channel profile (fill this in — every agent reads it first)
 
+- Channel ID: UCCJAzdh0nqqocF3XerQCU_Q (https://www.youtube.com/channel/UCCJAzdh0nqqocF3XerQCU_Q)
 - Channel name:
 - Niche / topic area:
 - Target audience (who, age, what they want):
