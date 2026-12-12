@@ -1,7 +1,7 @@
 # Channel profile (fill this in — every agent reads it first)
 
 - Channel ID: UCCJAzdh0nqqocF3XerQCU_Q (https://www.youtube.com/channel/UCCJAzdh0nqqocF3XerQCU_Q)
-- Channel name:
+- Channel name: XplaneTV
 - Niche / topic area:
 - Target audience (who, age, what they want):
 - Tone & style (e.g. calm explainer, high-energy, storytelling):
