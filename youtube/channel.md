@@ -4,10 +4,10 @@
 - Channel name: Xplane
 - Handle: @XplaneTV
 - Tagline: "Big ideas, explained simply"
-- Niche / topic area: simple, AI-powered explainer videos and Shorts on science, technology and curious everyday questions (not the X-Plane flight simulator)
+- Niche / topic area: OPEN — any topic with the strongest viral potential (curiosity, survival/"what if" scenarios, weird facts, trends, stories, challenges). Not limited to science/tech. Pick whatever is most likely to get clicks and shares right now.
 - Example topics already on the channel: "30 days trapped in an airport", deep-sea diving depth & pressure, "Why you sound weird" (hearing your own recorded voice), "Bulby & Ma: The Glow Adventure" (character story)
-- Size (Dec 2026): 3 subscribers, 13 videos — early stage, so favour searchable, curiosity-driven topics
-- Target audience: curious general viewers and students who want big ideas made simple
+- Size (Dec 2026): 3 subscribers, 13 videos — early stage, so favour Shorts-friendly, high-curiosity topics that the algorithm can push to new viewers
+- Target audience: broad — anyone scrolling Shorts/YouTube; must hook a stranger in 2 seconds
 - Tone & style: friendly, simple, curious; animated cartoon look — stick figures and cute characters (lightbulb "Bulby", orange character), bold thumbnail text
 - Languages: English and Hindi (make both versions where possible)
 - Long-form length target (minutes): 5-8
