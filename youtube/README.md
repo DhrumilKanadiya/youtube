@@ -14,5 +14,5 @@ Run everything with `/yt-pipeline [optional topic]`. One-time editor setup: `bas
 | 8. Edit into a finished MP4 (motion, voiceover, captions, music) | yt-editor + tools/assemble.py | edit.json, render/*.mp4 |
 
 Episodes live in `youtube/episodes/<YYYY-MM-DD>-<slug>/`. Formats are in `youtube/formats.md`.
-Credits are only spent with approval (or a standing budget in channel.md). Uploading is manual for now.
+Credits are only spent with approval (or a standing budget in channel.md). Uploading runs through the "Upload episode to YouTube" GitHub Action, only after the owner says yes for that video. Setup: youtube/UPLOAD_SETUP.md.
 Ideas and caption code adapted from youtube-automation-agent (MIT): see tools/THIRD_PARTY.md.

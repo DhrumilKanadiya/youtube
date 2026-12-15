@@ -21,3 +21,18 @@
 - Topics to avoid:
 - Brand colours / thumbnail style: deep purple/indigo starry background with orange-gold accents; logo is a half-purple, half-orange brain Thumbnails/covers for the 3D style: one photoreal hero object, 1-3 white words.
 - OpenArt project + folder for generated media: project "Personal Project" (id PT28NFF51Yd5OvTjQwkb); one folder per video named "Xplane - <video>". Geminids Short folder id G11AHqgk94BzVqx34XqF.
+
+## Standing OpenArt budget (set by Dhrumil, Dec 15 2026)
+- Daily Short: up to **1,200 OpenArt credits per Short**, one Short per day. The daily scheduled run may spend within this cap without asking.
+- Before generating, check the OpenArt balance. If the planned total is over 1,200, or the balance is lower than the planned total, do not generate: stop and report the shortfall.
+- Long videos and anything over this cap still need approval.
+
+### Fallback when credits run low (pick the best tier the balance covers, never over the 1,200 cap)
+Prices from openart_model_cost on 2026-12-15 (Starter plan). Re-check them every run.
+1. **Premium:** Veo 3.1 Lite 720p image-to-video per shot. About 1,040 for an 8-shot Short.
+2. **Budget AI video (OpenArt):** Seedream 5.5 stills (about 9 each) + Vivix W1 720p image-to-video (25 per 5 s), or PixVerse V6 540p (50 per 5 s) for shots that need better motion. About 270-470 for 8 shots. Check every clip; redo a bad one once at most.
+3. **Animated stills:** Seedream 5.5 stills only, Ken Burns motion in tools/assemble.py, plus one cheap clip for the hook if it fits. About 75-100.
+4. **Other generators:** Abracadabrax (Kling 3 Pro is about 630 per 5 s clip; balance 0 on 2026-12-15) only if its balance covers the plan. Higgsfield's connector here is read-only and cannot generate.
+5. **Nothing fits:** stop, commit the plan, and tell Dhrumil the balance and the OpenArt top-up link. Never fake or reuse footage.
+Say in the final report which tier was used.
+- This budget covers credits only. Uploading to YouTube still follows the upload rule in CLAUDE.md.
