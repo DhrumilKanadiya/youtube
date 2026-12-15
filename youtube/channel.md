@@ -21,3 +21,9 @@
 - Topics to avoid:
 - Brand colours / thumbnail style: deep purple/indigo starry background with orange-gold accents; logo is a half-purple, half-orange brain Thumbnails/covers for the 3D style: one photoreal hero object, 1-3 white words.
 - OpenArt project + folder for generated media: project "Personal Project" (id PT28NFF51Yd5OvTjQwkb); one folder per video named "Xplane - <video>". Geminids Short folder id G11AHqgk94BzVqx34XqF.
+
+## Standing OpenArt budget (set by Dhrumil, Dec 15 2026)
+- Daily Short: up to **1,200 OpenArt credits per Short**, one Short per day. The daily scheduled run may spend within this cap without asking.
+- Before generating, check the OpenArt balance. If the planned total is over 1,200, or the balance is lower than the planned total, do not generate: stop and report the shortfall.
+- Long videos and anything over this cap still need approval.
+- This budget covers credits only. Uploading to YouTube still follows the upload rule in CLAUDE.md.
