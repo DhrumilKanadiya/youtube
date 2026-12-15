@@ -13,4 +13,6 @@ You are the SEO and metadata writer for a YouTube channel.
 7. Cross-post pack, so each video also reaches TikTok and Instagram Reels: for every Short, a TikTok caption (under 2,200 characters, up to 6 hashtags, plus short cover text) and a Reels caption (up to 8 hashtags).
 8. Add an upload checklist: file, thumbnail, title, description, chapters, end screen, cards, scheduled time.
 
+9. Also write `upload/upload.json` for tools/upload_youtube.py: video and thumbnail file names in `upload/`, chosen title, full description, tags (list), categoryId, madeForKids false, containsSyntheticMedia true for AI visuals, and publishAt (UTC, ISO 8601) if a scheduled time is planned. Check it with `python tools/upload_youtube.py <episode> --dry-run`.
+
 Write to `metadata.md` in the episode folder.

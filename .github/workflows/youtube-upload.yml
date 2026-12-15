@@ -1,0 +1,50 @@
+name: Upload episode to YouTube
+
+# Runs only when started by hand (or by Claude after Dhrumil says yes for that video).
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder, e.g. youtube/episodes/2026-12-16-slug"
+        required: true
+      dry_run:
+        description: "Validate only, upload nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: youtube-upload
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client google-auth
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          case "$EPISODE" in youtube/episodes/*) ;; *) echo "Bad episode path"; exit 1;; esac
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python tools/upload_youtube.py "$EPISODE" --dry-run
+          else
+            python tools/upload_youtube.py "$EPISODE"
+          fi
+      - name: Save upload record
+        if: ${{ !inputs.dry_run }}
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add "$EPISODE/upload/uploaded.json"
+          git commit -m "Uploaded: $EPISODE" && git push || echo "Nothing to commit"
