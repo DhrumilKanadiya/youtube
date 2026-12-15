@@ -112,3 +112,9 @@ dry christmas tree fire, how fast does a christmas tree burn, christmas tree fir
 - [ ] Pinned comment: post and pin right after publishing.
 - [ ] Scheduled time: [owner to choose]. Channel cadence is 1 Short per day; no fixed slot is written in channel.md.
 - [ ] Owner's explicit confirmation received for this video before publishing.
+
+## Published
+
+- 2026-12-15, Public, on Xplane: https://youtube.com/shorts/hLn5uEWoa98
+- Uploaded in YouTube Studio with the title, description and tags above; Science & Technology; English; not made for kids; AI-use disclosure: No (original Blender animation; narration is a synthetic voice).
+- Pinned comment not posted yet.
