@@ -1,0 +1,28 @@
+{
+  "_status": "NOT READY - the video and cover are NOT made yet. 'video' and 'thumbnail' are planned paths only; no media exists. Do not upload until both files exist, pass QA, and the channel owner confirms this video.",
+  "ready": false,
+  "video": "sand-short.mp4",
+  "thumbnail": "cover.jpg",
+  "title": "How Dangerous Is One Grain of Sand at 99% Light Speed?",
+  "description": "How dangerous is one grain of sand at 99% light speed? A 1-milligram grain would carry about a year of electricity for 14 American homes.\nAnd it can never reach 100%. Here's why, plus the real particle a Utah detector caught in 1991.\n\nWe step a 1 mg grain up a speed dial. At about 10% light speed, its motion energy matches about 4 days of one U.S. home's electricity. About 50%: about 4 months. About 90%: about 3 years. About 99%: about 14 homes for a whole year.\n\nWhy not 100%? Anything with mass would need infinite energy to reach light speed.\n\nThe real case: on Oct. 15, 1991, the Fly's Eye detector in Utah caught the \"Oh-My-God particle\", one cosmic ray carrying about the energy of a slow curveball.\n\nHow we got the numbers: relativistic kinetic energy K = (gamma - 1)mc^2 for a 1 mg grain, compared with the U.S. EIA's 2022 average of 10,791 kWh per home per year. This is our own calculation, rounded with \"about\".\n\nWhat should we speed up next? Tell us in the comments.\n\nSources:\n- The Physics Factbook, Mass of a Grain of Sand: https://hypertextbook.com/facts/2003/MarinaTheodoris.shtml\n- OpenStax University Physics Vol. 3, 5.9 Relativistic Energy: https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy\n- HyperPhysics, Relativistic energy: https://hyperphysics.gsu.edu/hbase/relativ/releng.html\n- U.S. EIA, How much electricity does an American home use?: https://www.eia.gov/tools/FAQs/faq.php?id=97&t=3\n- Wikipedia, Oh-My-God particle: https://en.wikipedia.org/wiki/Oh-My-God_particle\n- Scientific American, Where Did the \"Oh-My-God\" Particle Come From?: https://www.scientificamerican.com/article/where-did-the-oh-my-god-particle-come-from/\n\nRelated: [RELATED VIDEO LINK: Can A Penny Dropped Off The Empire State Building Kill? - add the Shorts URL in Studio]\n\nA sand grain at 99% light speed is a hypothetical scenario. All visuals are AI-generated illustrations (3D renders), including the Utah sky shot. None of it is real footage.\n\nXplane: big ideas, explained simply. A new Short every day: @XplaneTV\n\n#Shorts #Physics #WhatIf",
+  "tags": [
+    "how dangerous is a grain of sand at light speed",
+    "grain of sand at light speed",
+    "sand at 99 percent light speed",
+    "what if",
+    "speed of light",
+    "why can't anything reach the speed of light",
+    "relativistic kinetic energy",
+    "special relativity",
+    "oh my god particle",
+    "cosmic ray",
+    "physics shorts",
+    "science shorts",
+    "space facts",
+    "xplane"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "private",
+  "madeForKids": false,
+  "containsSyntheticMedia": true
+}
