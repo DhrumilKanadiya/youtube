@@ -1,0 +1,40 @@
+{
+  "status": "NOT_READY: video and cover not generated yet (no OpenArt credits spent this run). Do not upload until the files exist and the channel owner confirms this upload.",
+  "owner_confirmed": false,
+  "channel": {
+    "name": "Xplane",
+    "handle": "@XplaneTV",
+    "id": "UCCJAzdh0nqqocF3XerQCU_Q"
+  },
+  "video_path": "youtube/episodes/2026-12-21-earth-stops-spinning/upload/earth-short.mp4",
+  "cover_path": "youtube/episodes/2026-12-21-earth-stops-spinning/upload/cover-final.jpg",
+  "format": "short",
+  "aspect_ratio": "9:16",
+  "title": "What If Earth Stopped Spinning for 1 Second?",
+  "description": "What if Earth stopped spinning for one second? At the equator, you're moving east at about 1,000 mph. The planet halts. You don't.\n\nEverything not attached to the rock keeps going: your mug, your car, the air. Trees and boulders get flung sideways, and winds scour the surface clean. Then the oceans drain toward the poles and leave one giant megacontinent around the equator. One day lasts a whole year: six months of sun, six of night.\n\nThe twist: Earth really is slowing. Days grow about 1.7 milliseconds longer per century, so it should never fully stop.\n\nWhere would you want to be standing? Comment below.\n\nSources:\n- Astronomy magazine: https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/\n- Esri ArcUser (Witold Fraczek), Earth without spin: https://www.esri.com/news/arcuser/0610/nospin.html\n- Smithsonian National Air and Space Museum, Ask an Explainer: https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen\n- Live Science, what if Earth stopped spinning: https://www.livescience.com/what-if-earth-stopped-spinning.html\n- Live Science, how fast Earth moves: https://www.livescience.com/32294-how-fast-does-earth-move.html\n- Sky at Night, if Earth stopped rotating: https://www.skyatnightmagazine.com/space-science/what-happen-earth-stopped-rotating\n- Sky at Night, how fast Earth spins: https://www.skyatnightmagazine.com/space-science/how-fast-does-earth-spin\n- Sky at Night, Earth's spin is slowing: https://www.skyatnightmagazine.com/news/earth-spin-slowing-down\n- Scientific American, Earth's rotation: https://scientificamerican.com/article/earth-rotation-summer-solstice/\n\nVisuals are AI-generated 3D renders.\n\nXplane: big ideas, explained simply. A new Short every day: @XplaneTV\n\n#Shorts #WhatIf #Space",
+  "tags": [
+    "what if earth stopped spinning",
+    "earth stops spinning",
+    "what if earth stopped spinning for 1 second",
+    "earth rotation",
+    "how fast does earth spin",
+    "1000 mph",
+    "earth spinning speed",
+    "what if",
+    "what if shorts",
+    "science shorts",
+    "space facts",
+    "earth slowing down",
+    "megacontinent",
+    "physics shorts",
+    "xplane"
+  ],
+  "hashtags": ["#Shorts", "#WhatIf", "#Space"],
+  "category_id": "28",
+  "made_for_kids": false,
+  "default_language": "en",
+  "altered_or_synthetic_content": true,
+  "privacy_status": "private",
+  "publish_at": null,
+  "pinned_comment": "At the equator you'd be moving east at about 1,000 mph when Earth stops. Where would you want to be standing?"
+}
