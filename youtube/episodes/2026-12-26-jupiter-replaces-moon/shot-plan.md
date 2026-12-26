@@ -1,6 +1,6 @@
 # Shot plan: What If Jupiter Replaced The Moon?
 
-**Status (2026-12-26): PLAN ONLY. No generation approved, nothing generated, 0 credits spent.** `channel.md` on main has no standing budget (only unmerged PR 1 does), so every paid tier needs the owner's approval.
+**Status (2026-12-26): MADE with the zero-credit Blender option.** 0 credits spent. The finished video is `upload/jupiter-short.mp4` (34.8 s). The paid tiers below were not used. To rebuild: `blender/textures.py`, `blender/render_all.sh`, `blender/make_clips.py`, then `tools/assemble.py`. Jupiter and Io textures are procedural illustrations; Earth is NASA's Blue Marble (the copy in the basemap-data Python package, because NASA's image hosts are blocked from the cloud machine).
 
 ## Credits (balance 324; prices checked 2026-12-26, 9:16)
 

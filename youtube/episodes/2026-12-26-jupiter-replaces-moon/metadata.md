@@ -1,6 +1,6 @@
 # Metadata: What If Jupiter Replaced the Moon?
 
-**PLAN ONLY. No video exists yet: nothing has been generated, rendered, uploaded or scheduled.** Recheck this text against the final cut.
+**Video rendered in Blender on 2026-12-26 with no credits. Not uploaded or scheduled: needs Dhrumil's yes.**
 
 ## Titles
 **Pick: What If Jupiter Replaced the Moon?**
@@ -22,7 +22,7 @@ At the Moon's distance, Jupiter's tidal force would be about 26,000 times the Mo
 
 Would you want this view for one night? Yes or no?
 
-This is a hypothetical scenario with AI-generated visuals. The size in the sky, orbit and tidal force are our own calculations from NASA data, assuming the Moon's average distance and a circular orbit. More earthquakes on Earth is a possibility, not a forecast. Io's flexing is also helped by Europa and Ganymede.
+This is a hypothetical scenario shown in original 3D animation. Jupiter's clouds and Io's surface are illustrations, and Io's motion is exaggerated. Earth uses NASA's Blue Marble map. The size in the sky, orbit and tidal force are our own calculations from NASA data, assuming the Moon's average distance and a circular orbit. More earthquakes on Earth is a possibility, not a forecast. Io's flexing is also helped by Europa and Ganymede.
 
 Sources:
 NASA, Jupiter: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html
@@ -54,7 +54,7 @@ Would you want this view for one night? Yes or no, and why?
 ## TikTok
 Cover text: 41x AS WIDE
 ```
-What if Jupiter replaced your Moon tonight? It would look about 41 times as wide, and it would not orbit us. Would you want this view for one night? Yes or no? (Hypothetical, AI visuals, our calculation from NASA data.) #space #jupiter #moon #whatif #astronomy
+What if Jupiter replaced your Moon tonight? It would look about 41 times as wide, and it would not orbit us. Would you want this view for one night? Yes or no? (Hypothetical, 3D animation, our calculation from NASA data.) #space #jupiter #moon #whatif #astronomy
 ```
 
 ## Instagram Reels
@@ -63,20 +63,20 @@ Jupiter replaces the Moon tonight. You'd lose more than the Moon.
 
 At best, we become its moon. Would you want this view for one night? Yes or no?
 
-Hypothetical scenario, AI visuals. The 41x size, 26,000x tidal force and 1.5-day orbit are our own calculations from NASA data.
+Hypothetical scenario, 3D animation. The 41x size, 26,000x tidal force and 1.5-day orbit are our own calculations from NASA data.
 
 #space #jupiter #moon #whatif #astronomy #spacefacts #reels
 ```
 
 ## Upload checklist
-- [ ] File: final 9:16 MP4, about 36 s. **Does not exist yet.**
-- [ ] Final cut matches the fact-checked script; "our calculation" labels are visible; Jupiter never fills the sky in shots 1, 2 and 8; no giant wave in shot 3
-- [ ] Music and images are cleared for use
-- [ ] Create `upload/upload.json` once the MP4 exists. Not made now: there is no file to point to, and the upload tool is only in unmerged PR 1
+- [ ] File: `upload/jupiter-short.mp4` (9:16)
+- [x] Final cut matches the fact-checked script; "our calculation" labels are visible; Jupiter never fills the sky in shots 1, 2 and 8; no giant wave in shot 3
+- [x] Music and images cleared: no music; own Blender renders; NASA Blue Marble map (public domain)
+- [x] `upload/upload.json` created (private by default). The upload tool that reads it is still in unmerged PR 1
 - [ ] Thumbnail/cover: from thumbnail.md
 - [ ] Title: the pick above
 - [ ] Description and tags pasted; every link opened
-- [ ] AI/altered content disclosure set (photoreal AI scenes)
+- [ ] Altered content question reviewed: visuals are 3D animation, narration is a synthetic voice
 - [ ] Audience setting (made for kids or not) confirmed by the owner
 - [ ] Chapters, end screen, cards: not used on a Short
 - [ ] Related video: penny Short, https://youtube.com/shorts/4YaW8AC_INc

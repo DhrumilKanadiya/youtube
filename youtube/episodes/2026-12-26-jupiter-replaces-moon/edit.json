@@ -1,0 +1,69 @@
+{
+  "output": "render/jupiter-short.mp4",
+  "aspect": "9:16",
+  "caption_style": "word-pop",
+  "voice": "am_puck",
+  "speed": 1.1,
+  "music": null,
+  "scenes": [
+    {
+      "clip": "clips/c01.mp4",
+      "duration": 4.0,
+      "motion": "still",
+      "text": "What if Jupiter replaced your Moon tonight? You'd lose more than the Moon.",
+      "title": "YOUR NEW MOON?"
+    },
+    {
+      "clip": "clips/c02.mp4",
+      "duration": 4.95,
+      "motion": "still",
+      "text": "Jupiter looks about forty-one times as wide. Still, it doesn't fill the sky.",
+      "caption": "Jupiter looks about 41 times as wide. Still, it doesn't fill the sky.",
+      "title": "41x AS WIDE"
+    },
+    {
+      "clip": "clips/c03.mp4",
+      "duration": 3.85,
+      "motion": "still",
+      "text": "Its tidal force is about twenty-six thousand times the Moon's.",
+      "caption": "Its tidal force is about 26,000 times the Moon's.",
+      "title": "26,000x"
+    },
+    {
+      "clip": "clips/c04.mp4",
+      "duration": 3.4,
+      "motion": "still",
+      "text": "But here's the twist. Jupiter would not orbit us."
+    },
+    {
+      "clip": "clips/c05.mp4",
+      "duration": 4.65,
+      "motion": "still",
+      "text": "It has three hundred eighteen times Earth's mass. At best, we become its moon.",
+      "caption": "It has 318 times Earth's mass. At best, we become its moon.",
+      "title": "318x MASS"
+    },
+    {
+      "clip": "clips/c06.mp4",
+      "duration": 4.4,
+      "motion": "still",
+      "text": "Give Earth enough speed to orbit. One lap takes about a day and a half.",
+      "title": "ABOUT 1.5 DAYS"
+    },
+    {
+      "clip": "clips/c07.mp4",
+      "duration": 4.9,
+      "motion": "still",
+      "text": "Jupiter's moon Io, slightly farther out, flexes by up to one hundred meters.",
+      "caption": "Jupiter's moon Io, slightly farther out, flexes by up to 100 meters.",
+      "title": "UP TO 100 m"
+    },
+    {
+      "clip": "clips/c08.mp4",
+      "duration": 4.6,
+      "motion": "still",
+      "text": "Earth could face more earthquakes. Would you want this view? Comment.",
+      "title": "ONE NIGHT?\\NYES OR NO"
+    }
+  ]
+}
