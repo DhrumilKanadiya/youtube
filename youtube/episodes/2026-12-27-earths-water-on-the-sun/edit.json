@@ -1,0 +1,29 @@
+{
+  "output": "render/water-sun-short.mp4",
+  "aspect": "9:16",
+  "caption_style": "word-pop",
+  "voice": "am_puck",
+  "speed": 1.1,
+  "music": null,
+  "scenes": [
+    {"clip": "clips/c01.mp4", "duration": 3.5, "title": "ALL EARTH'S WATER",
+     "text": "All of Earth's water is falling into the Sun. Does it go out?"},
+    {"clip": "clips/c02.mp4", "duration": 3.25, "title": "1,385 KM WIDE",
+     "text": "That's every ocean, lake and ice cap in one ball."},
+    {"clip": "clips/c03.mp4", "duration": 3.25, "title": "1,000x WIDER",
+     "text": "But the Sun is a thousand times wider.", "caption": "But the Sun is 1,000 times wider."},
+    {"clip": "clips/c04.mp4", "duration": 3.75,
+     "text": "Dropped from Earth's distance, it falls for sixty-five days.",
+     "caption": "Dropped from Earth's distance, it falls for 65 days."},
+    {"clip": "clips/c05.mp4", "duration": 3.4, "title": "616 KM/S",
+     "text": "It hits at over six hundred kilometers every second.",
+     "caption": "It hits at over 600 kilometers every second."},
+    {"clip": "clips/c06.mp4", "duration": 5.85, "title": "~8 DAYS OF\\NSUN ENERGY",
+     "text": "That doesn't cool the Sun. The crash carries about as much energy as the Sun makes in eight days.",
+     "caption": "That doesn't cool the Sun. The crash carries about as much energy as the Sun makes in 8 days."},
+    {"clip": "clips/c07.mp4", "duration": 4.7, "title": "NOT FIRE. FUSION.",
+     "text": "And the Sun isn't a fire. It's fusion, deep in the core. Water can't smother it."},
+    {"clip": "clips/c08.mp4", "duration": 5.0, "title": "WHAT NEXT?",
+     "text": "So the Sun keeps shining. Earth is left bone dry. What should we drop in next?"}
+  ]
+}
