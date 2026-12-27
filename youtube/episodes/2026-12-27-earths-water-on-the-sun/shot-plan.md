@@ -1,6 +1,6 @@
 # Shot plan: All of Earth's water vs the Sun (Short, 9:16)
 
-**Status: Blender render, 0 credits.** Rendering in progress on 2026-12-27. No OpenArt generation is approved, and nothing has been spent.
+**Status: MADE in Blender, 0 credits.** Finished video: `upload/water-sun-short.mp4` (32.7 s, 1080x1920, -14.6 LUFS). Not uploaded. No OpenArt credits were spent.
 Why Blender: there is no "Standing OpenArt budget" in `youtube/channel.md` on main, so the video is made for free by code.
 OpenArt balance: **324 credits** (checked 2026-12-27).
 
@@ -33,21 +33,19 @@ Visuals are as built in `blender/scenes.py`: 720x1280, 30 fps, 33.0 s total. VO,
 
 ## Scale notes
 - **Shots 2 and 3 use true sizes** (1 unit = 1,000 km): ball radius 692.5 km, Earth 6,371 km, Sun 695,700 km.
-- Shot 2: the ball ends about 18% nearer the camera than Earth's centre, so it looks about 22% too large (Earth looks ~7.5 balls wide, not 9.2). **Check before keeping the "Sizes to scale" label.**
+- Shot 2: the ball sits level with Earth's centre, so perspective keeps the 9.2-to-1 size ratio (measured about 9 to 1 on the last frame).
 - Shot 3: ball and Sun's edge are about equally far from the camera. The ball ends under one pixel wide, so the **ring marks it**; the ring is a marker, not to scale.
 - Shot 4: the ball is **drawn enlarged as it recedes** (up to 4.2x) so it stays visible. Distances and sizes are not to scale.
 - Shots 1 and 5-8 are illustrations. The look of the crash in shot 6 is unknown, not simulated physics.
 
-## Not in scenes.py: add in the clip or edit step
-- Shot 4 day counter, matched to the ball: it reaches day 65 at 95% of the clip (3.6 s).
-- Shot 5 cut to black for 3 frames at contact.
-- Small labels (`make_clips.py`); titles, voice and captions (`tools/assemble.py`).
+## Added after rendering
+`blender/make_clips.py`: small labels, shot 4's day counter (matched to the ball) and shot 5's 3 black frames. `tools/assemble.py`: titles, voice, captions.
 
 ## Rebuild (run from this episode folder)
 1. `python3 blender/textures.py <tex_dir> <dir with bmng.jpg and etopo1.jpg>` (create `<tex_dir>` first).
 2. `bash blender/render_all.sh <tex_dir> <frames_dir> s1 s2 s3 s4 s5 s6 s7 s8` (skips finished frames).
-3. `python3 blender/make_clips.py <frames_dir> clips`. **Not in this folder yet:** needs this Short's labels, the counter and 30 fps input.
-4. `python3 ../../../tools/assemble.py edit.json` (also still to write). It slows a clip if its voice line runs longer.
+3. `python3 blender/make_clips.py <frames_dir> clips`.
+4. `python3 ../../../tools/assemble.py edit.json`. It slows a clip if its voice line runs longer.
 
 ## Texture sources
 - Dry Earth: NASA Blue Marble (`bmng.jpg`) and NOAA ETOPO1 (`etopo1.jpg`) from the `basemap-data` Python package, recoloured by code. Illustration.

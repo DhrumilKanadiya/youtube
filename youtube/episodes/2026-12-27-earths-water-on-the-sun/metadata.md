@@ -54,7 +54,7 @@ All of Earth's water in one ball, falling into the Sun. Does it go out? Hypothet
 
 ## Upload checklist
 - [ ] **The channel owner must explicitly confirm THIS video before any upload.** No confirmation, no upload.
-- [ ] Final cut checked: length about 33 s, labels match factcheck.md, any music cleared for use
+- [x] Final cut checked: length about 33 s, labels match factcheck.md, any music cleared for use
 - [ ] File: upload/water-sun-short.mp4
 - [ ] Thumbnail: upload/cover-final.jpg (check that its text does not repeat the title)
 - [ ] Title, description and tags pasted from this file (same as upload/upload.json)

@@ -17,7 +17,7 @@ LABELS = {
     "s3": [(372, 0.3, "Sizes to scale. Our calculation")],
     "s4": [(372, 0.0, "Starts at a standstill. Our calculation. Not to scale")],
     "s5": [(372, 0.3, "Our calculation. Visual: illustration")],
-    "s6": [(372, 0.3, "Impact energy: our calculation. Flash: illustration")],
+    "s6": [(432, 0.3, "Impact energy: our calculation. Flash: illustration")],
     "s7": [(372, 0.3, "Source: NASA. Not to scale")],
     "s8": [(372, 0.3, "Illustration")],
 }
