@@ -37,7 +37,7 @@ Calculated by researchers: pressure of 4.7 bar at 6 °C and 10.2 bar at 30 °C, 
 Estimated by eye doctors: the 0.05 seconds. It depends on distance and speed.
 How rare: bottle tops and broken bottle glass of all kinds caused 90 of 12,889 eye injuries (0.7%) in one combined database.
 
-About this video: original 3D animation made in Blender. It is an illustration, slowed down and not to scale. The narration is a synthetic voice.
+About this video: original 3D animation made in Blender. It is an illustration, slowed down and not to scale. The narration is a synthetic voice and the sound effects are made by code.
 
 Sources:
 AAO, safe opening: https://aao.org/newsroom/news-releases/detail/dont-add-champagne-mishap-to-2020-dumpster-fire
@@ -70,7 +70,7 @@ Everyone watches the cork. In simulations, the gas behind it breaks the sound ba
 
 ## Upload checklist
 - [ ] **The channel owner must explicitly confirm THIS video before any upload.** No confirmation, no upload.
-- [ ] Final cut checked: length about 31.5 s, 1080x1920, labels match factcheck.md, no music
+- [x] Final cut checked: length 31.5 s, 1080x1920, labels match factcheck.md, no music
 - [ ] File: upload/champagne-cork-short.mp4
 - [ ] Thumbnail: upload/cover-final.jpg (cork flying out of a green bottle, "THE SLOW PART?"; check that its text does not repeat the title)
 - [ ] Title, description and tags pasted from this file (same as upload/upload.json)

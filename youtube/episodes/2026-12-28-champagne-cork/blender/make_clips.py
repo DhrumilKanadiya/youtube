@@ -29,6 +29,7 @@ PlayResY: 1920
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment
 Style: L,DejaVu Sans,33,&H00F0F0F0,&H00101010,&H80000000,-1,1,3,1,8
+Style: LB,DejaVu Sans,33,&H00F0F0F0,&H38140814,&H00000000,-1,3,8,0,8
 Style: B,DejaVu Sans,40,&H00FFFFFF,&H00101010,&H80000000,-1,1,3,1,8
 Style: Title,DejaVu Sans,73,&H0030B4FF,&H30140814,&H00000000,-1,3,14,0,8
 
@@ -63,9 +64,9 @@ def counter(n, fn):
 os.makedirs(OUT, exist_ok=True)
 for s in sys.argv[3:] or list(LABELS):
     n = len([f for f in os.listdir(f"{FR}/{s}") if f[:4].isdigit()])
-    ev = [line(0, 30, "L", 372, LABELS[s], fade="" if s in ("s1", "loop") else "\\fad(200,0)")]
+    ev = [line(0, 30, "LB" if s == "s5" else "L", 372, LABELS[s], fade="" if s in ("s1", "loop") else "\\fad(200,0)")]
     if s == "s2":  # only the two sourced values are shown, never the ones in between
-        ev += [line(0, 1.0, "B", 500, "6 °C\\N4.7 bar", 790, "\\fad(150,150)"), line(2.6, 30, "B", 500, "30 °C\\N10.2 bar", 790, "\\fad(150,0)")]
+        ev += [line(0, 1.0, "B", 452, "6 °C\\N4.7 bar", 745, "\\fad(150,150)"), line(2.6, 30, "B", 432, "30 °C\\N10.2 bar", 750, "\\fad(150,0)")]
     if s == "s3":
         ev += counter(n, lambda t: f"~{round(30 * ease(t / 1.6))} MPH")
     if s == "s6":

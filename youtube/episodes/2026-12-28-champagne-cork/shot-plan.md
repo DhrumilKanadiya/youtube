@@ -1,6 +1,7 @@
 # Shot plan: How Dangerous Is a Champagne Cork? (Short, 9:16)
 
-**Route: Blender, 0 credits.** There is no "Standing OpenArt budget" in `youtube/channel.md` on main, so no credits may be spent.
+**Status: MADE in Blender, 0 credits.** Finished video: `upload/champagne-cork-short.mp4` (31.5 s, 1080x1920, -14.4 LUFS). Not uploaded.
+**Why Blender:** There is no "Standing OpenArt budget" in `youtube/channel.md` on main, so no credits may be spent.
 OpenArt balance: **324 credits** (checked 2026-12-28).
 
 ## Cost comparison (8 shots + cover)

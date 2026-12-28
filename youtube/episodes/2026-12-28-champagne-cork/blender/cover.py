@@ -5,8 +5,8 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 im = Image.open(sys.argv[1]).convert("RGB").resize((1080, 1920), Image.LANCZOS)
 im = ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.08)).enhance(1.15)
-big = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 178)
-words = [(540, 215, "THE SLOW"), (540, 415, "PART?")]
+big = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 150)
+words = [(540, 175, "THE SLOW"), (540, 345, "PART?")]
 shade = Image.new("L", im.size, 0)
 d = ImageDraw.Draw(shade)
 for x, y, s in words:
