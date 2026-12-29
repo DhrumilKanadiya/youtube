@@ -1,6 +1,6 @@
 # Shot plan: What If You Folded Paper 42 Times? (Short, 9:16)
 
-**Status: made in Blender, 0 credits.** Not uploaded.
+**Status: MADE in Blender, 0 credits.** Finished video: `upload/paper-42-folds-short.mp4` (34.3 s, 1080x1920, -14.5 LUFS). Not uploaded.
 **Why Blender:** there is no "Standing OpenArt budget" in `youtube/channel.md` on main, so no credits may be spent.
 OpenArt balance: **324 credits** (checked 2026-12-29).
 
@@ -21,7 +21,7 @@ Built in `blender/scenes.py` at 30 fps, finished at 1080x1920. Voiceover and fac
 | # | Clip | Visual as built | Title | Label |
 |---|---|---|---|---|
 | 1 | 3.3 s | Sheet is already folding on frame 1, then a white column shoots up past the Moon | 42 FOLDS | Thought experiment. Paper about 0.1 mm thick. Not to scale |
-| 2 | 7.8 s | Seven folds at true A4 size while the camera moves in; fold eight springs back three times | 1 SHEET, then a counter to 7 FOLDS | 128 layers, about 1.3 cm. A4 sheet, 0.1 mm paper |
+| 2 | 8.0 s | Seven folds at true A4 size while the camera moves in; fold eight springs back three times | 1 SHEET, then a counter to 7 FOLDS | 128 layers, about 1.3 cm. A4 sheet, 0.1 mm paper |
 | 3 | 3.2 s | Block doubles three times beside a mug about 10 cm tall | 10 FOLDS | 1,024 layers, 10.2 cm. Width not to scale |
 | 4 | 2.9 s | Tower doubles beside a snowy peak at sunset; the heights share one scale | 27 FOLDS | 13.4 km vs Everest 8.85 km. Width not to scale |
 | 5 | 2.4 s | Tower climbs through the thin blue line at Earth's edge | 30 FOLDS | 107 km. Space line: 100 km (FAI). Not to scale |

@@ -8,7 +8,7 @@ import numpy as np
 import soundfile as sf
 
 SR = 48000
-DUR = [3.3, 7.8, 3.2, 2.9, 2.4, 3.7, 3.9, 6.9]
+DUR = [3.3, 8.0, 3.2, 2.9, 2.4, 3.7, 3.9, 6.9]
 T = np.concatenate([[0], np.cumsum(DUR)])
 rng = np.random.default_rng(7)
 out = np.zeros(int(T[-1] * SR))

@@ -12,14 +12,14 @@ FR, OUT = sys.argv[1:3]
 FPS = 30
 T = "Title"
 EVENTS = {  # shot -> (start, end, style, y, text); 30 means "until the clip ends"
-    "s1": [(0, 30, "L", 372, "Thought experiment. Paper about 0.1 mm thick\\NNot to scale")],
+    "s1": [(0, 30, "LB", 372, "Thought experiment. Paper about 0.1 mm thick\\NNot to scale")],
     "s2": [(3.5, 30, "L", 372, "128 layers, about 1.3 cm. A4 sheet, 0.1 mm paper")],
     "s3": [(0, 30, "L", 372, "1,024 layers, 10.2 cm. Width not to scale")],
     "s4": [(0, 30, "L", 372, "13.4 km vs Everest 8.85 km. Width not to scale")],
-    "s5": [(0, 30, "L", 372, "107 km. Space line: 100 km (FAI). Not to scale")],
-    "s6": [(0, 30, "L", 372, "219,902 km, 57% of the average distance\\NNot to scale. Orange mark: halfway")],
-    "s7": [(0.3, 30, "L", 372, "439,805 km vs 384,400 km average (NASA)\\NNot to scale")],
-    "s8": [(0, 1.1, "L", 372, "Real A4 stack at 42 folds: narrower than\\Na typical bacterium"),
+    "s5": [(0, 30, "LB", 372, "107 km. Space line: 100 km (FAI). Not to scale")],
+    "s6": [(0, 30, "LB", 372, "219,902 km, 57% of the average distance\\NNot to scale. Orange mark: halfway")],
+    "s7": [(0.3, 30, "LB", 372, "439,805 km vs 384,400 km average (NASA)\\NNot to scale")],
+    "s8": [(0, 1.1, "LB", 372, "Real A4 stack: narrower than a typical bacterium"),
            (1.1, 5.45, T, 230, "REAL RECORD: 12"),
            (1.1, 5.45, "L", 372, "Britney Gallivan, 2002 (Guinness World Records)\\NIllustration: only 5 folds shown"),
            (5.45, 30, T, 230, "YOUR TURN?")],
