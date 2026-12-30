@@ -1,0 +1,32 @@
+{
+  "output": "render/longest-straw-short.mp4",
+  "aspect": "9:16",
+  "caption_style": "word-pop",
+  "voice": "am_puck",
+  "speed": 1.1,
+  "music": "sfx.wav",
+  "music_volume": 0.5,
+  "scenes": [
+    {"clip": "clips/c01.mp4", "duration": 3.5, "title": "35 FT STRAW",
+     "text": "This straw is thirty-five feet tall. You can't drink from it.",
+     "caption": "This straw is 35 feet tall. You can't drink from it."},
+    {"clip": "clips/c02.mp4", "duration": 3.9, "title": "AIR PUSHES",
+     "text": "You don't pull a drink up. You lower the pressure, and air pushes it up."},
+    {"clip": "clips/c03.mp4", "duration": 3.0, "title": "~23 FT",
+     "text": "In one test, someone got about twenty-three feet.",
+     "caption": "In one test, someone got about 23 feet."},
+    {"clip": "clips/c04.mp4", "duration": 3.1, "title": "~34 FT LIMIT",
+     "text": "Even a perfect vacuum stops at about thirty-four.",
+     "caption": "Even a perfect vacuum stops at about 34."},
+    {"clip": "clips/c05.mp4", "duration": 2.8, "title": "BOILING, NOT HOT",
+     "text": "Up there, the water starts to boil, without heat."},
+    {"clip": "clips/c06.mp4", "duration": 2.7, "title": "EVEREST: ~11 FT",
+     "text": "On top of Everest? About eleven feet.",
+     "caption": "On top of Everest? About 11 feet."},
+    {"clip": "clips/c07.mp4", "duration": 7.4, "title": "~380 FT",
+     "text": "But this tree lifts water about three hundred eighty feet. Evaporation from its leaves pulls it up in unbroken threads.",
+     "caption": "But this tree lifts water about 380 feet. Evaporation from its leaves pulls it up in unbroken threads."},
+    {"clip": "clips/c08.mp4", "duration": 3.0, "title": "STRAW OR TREE?",
+     "text": "So what surprised you more: the straw, or the tree?"}
+  ]
+}
