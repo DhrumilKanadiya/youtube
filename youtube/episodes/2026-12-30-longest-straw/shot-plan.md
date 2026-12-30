@@ -2,7 +2,7 @@
 
 **Total OpenArt credits: 0.** Made in Blender (Cycles, code-built 3D scenes), 9:16, 8 shots, 29.4 s planned.
 
-- **Status:** Blender route, in production. **Not uploaded**; uploading needs the owner's explicit OK for this video.
+- **Status:** MADE in Blender. Final cut 29.4 s, 1080x1920. **Not uploaded**; uploading needs the owner's explicit OK for this video.
 - **Why Blender:** `channel.md` on main has no standing OpenArt budget (PR #1 is unmerged) and no spend is approved for this Short. No OpenArt folder was made and nothing was generated there.
 - **Fact-check:** PASS (`factcheck.md`).
 
@@ -52,7 +52,7 @@ There are no AI prompts; the picture column describes the scene code.
 - **Effects:** made in code by `blender/sfx.py` from filtered noise and sine waves: rising water, bubbles, pump, wind, whooshes and soft knocks. No samples.
 - **Music:** none. `edit.json` lists `sfx.wav` in its `music` field only because that is the background-track slot (volume 0.5).
 - **Voice:** Kokoro `am_puck`, speed 1.1, run locally for free. Captions: `word-pop`.
-- **Sync check:** effect times are fixed to the planned durations. If the voiceover lengthens a shot, later effects drift; update `DUR` in `sfx.py`.
+- **Sync check:** every voiceover fits its planned shot length, so the effects line up with the picture.
 
 ## Rebuild
 
