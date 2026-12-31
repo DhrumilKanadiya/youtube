@@ -1,0 +1,32 @@
+{
+  "output": "render/584-million-miles-short.mp4",
+  "aspect": "9:16",
+  "caption_style": "word-pop",
+  "voice": "am_puck",
+  "speed": 1.1,
+  "music": "sfx.wav",
+  "music_volume": 0.5,
+  "scenes": [
+    {"clip": "clips/c01.mp4", "duration": 5.45, "title": "584 MILLION MI",
+     "text": "You travel about five hundred eighty-four million miles every year. Without leaving home.",
+     "caption": "You travel about 584 million miles every year. Without leaving home."},
+    {"clip": "clips/c02.mp4", "duration": 4.6, "title": "1,000 MPH",
+     "text": "The equator spins at about a thousand miles an hour. That's the slow part.",
+     "caption": "The equator spins at about 1,000 miles an hour. That's the slow part."},
+    {"clip": "clips/c03.mp4", "duration": 3.0, "title": "67,000 MPH",
+     "text": "Around the Sun? About sixty-seven thousand.",
+     "caption": "Around the Sun? About 67,000."},
+    {"clip": "clips/c04.mp4", "duration": 3.1, "title": "JUST OVER 2 MIN",
+     "text": "New York to Los Angeles: just over two minutes.",
+     "caption": "New York to Los Angeles: just over 2 minutes."},
+    {"clip": "clips/c05.mp4", "duration": 4.2, "title": "BILLIONS A YEAR",
+     "text": "And the Sun carries us around the Milky Way, billions of miles yearly."},
+    {"clip": "clips/c06.mp4", "duration": 3.3, "title": "NEVER BACK",
+     "text": "In the galaxy, you never come back to where you started."},
+    {"clip": "clips/c07.mp4", "duration": 4.85, "title": "1 LAP AGO",
+     "text": "About one galactic lap ago, some of the first known dinosaurs walked the Earth."},
+    {"clip": "clips/c08.mp4", "duration": 4.6, "title": "584M x YOUR AGE",
+     "text": "Multiply five hundred eighty-four million by your age. What's your number?",
+     "caption": "Multiply 584 million by your age. What's your number?"}
+  ]
+}
