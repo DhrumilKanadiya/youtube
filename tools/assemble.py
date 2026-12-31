@@ -253,9 +253,9 @@ def main():
         if cfg.get("music"):
             music = cfg["music"] if os.path.isabs(cfg["music"]) else os.path.join(base, cfg["music"])
             cmd += ["-stream_loop", "-1", "-i", music]
-            af = (f"[2:a]volume={cfg.get('music_volume', 0.12)},aresample=48000[m];[1:a]aresample=48000,asplit[v][sc];"
+            af = (f"[2:a]volume={cfg.get('music_volume', 0.12)},aresample=48000[m];[1:a]aresample=48000,asplit[vo][sc];"
                   "[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[duck];"
-                  "[v][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+                  "[vo][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         else:
             af = "[1:a]aresample=48000,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
         cmd += ["-filter_complex", f"[0:v]{vf}[v];{af}", "-map", "[v]", "-map", "[a]", "-t", f"{t:.3f}",
