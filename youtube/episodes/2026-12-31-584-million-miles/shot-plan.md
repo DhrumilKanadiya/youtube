@@ -1,6 +1,6 @@
 # Shot plan: 584 million miles without leaving home
 
-**Total OpenArt credits: 0.** Made in Blender (Cycles, code-built 3D scenes), 9:16, 8 shots, about 33 s.
+**Total OpenArt credits: 0.** Made in Blender (Cycles, code-built 3D scenes), 9:16, 8 shots, 33.1 s final cut, 1080x1920.
 
 - **Status:** MADE in Blender. **Not uploaded**; uploading needs the owner's explicit OK for this video.
 - **Why Blender:** `channel.md` on main has no standing OpenArt budget (PR #1 is unmerged) and no spend is approved for this Short. No OpenArt folder was made and nothing was generated there.

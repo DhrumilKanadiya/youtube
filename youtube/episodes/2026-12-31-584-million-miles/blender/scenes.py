@@ -247,7 +247,7 @@ def planet(name, tex, radius, polar, loc, rot, sun, strength=1.0, clouds=None, a
     geo = g.n("NewGeometry")
     lit = g.vmath("DOT_PRODUCT", geo.outputs["Normal"], Vector(sun).normalized(), 1)
     lam = g.math("ADD", g.math("MULTIPLY", lit, 1 - terminator), terminator, True)
-    lam = g.math("POWER", lam, power)
+    lam = g.math("MAXIMUM", g.math("POWER", lam, power), 0.4 * terminator)  # a little light on the night side
     col = g.img(tex)
     if clouds:
         c = g.img(clouds)
@@ -340,7 +340,7 @@ def ball(name, r, m, loc=(0, 0, 0)):
     return ghost(o)
 
 
-def sun_ball(r, loc=(0, 0, 0)):
+def sun_ball(r, loc=(0, 0, 0), halo_size=3.4):
     """Glowing Sun with moving granulation and a dark-orange limb."""
     g = Nodes("sun")
     geo, tc = g.n("NewGeometry"), g.n("TexCoord")
@@ -358,14 +358,14 @@ def sun_ball(r, loc=(0, 0, 0)):
     g.put(em.inputs["Color"], rp.outputs[0])
     g.put(em.inputs["Strength"], g.math("ADD", 1.2, g.math("MULTIPLY", face, 2.6)))
     o = ball("sun", r, g.finish(em.outputs[0]), loc)
-    c = glow_card("corona", (1.0, 0.36, 0.06), r * 3.4, 1.7, 2.6)
+    c = glow_card("corona", (1.0, 0.36, 0.06), r * halo_size, 1.7, 2.6)
     c.location = loc
     return o, c
 
 
-def earth(r, loc, sun, rot=(0.0, 0.41, 0.0), strength=1.6, cloud=True):
+def earth(r, loc, sun, rot=(0.0, 0.41, 0.0), strength=1.6, cloud=True, night=0.03):
     e = planet("earth", "earth.jpg", r, r, loc, rot, sun, strength, "clouds.jpg" if cloud else None,
-               (0.25, 0.5, 1.0), 0.8, 0.03)
+               (0.25, 0.5, 1.0), 0.8, night)
     return e, halo(e, r * 1.045, (0.25, 0.52, 1.0), sun, 0.5 * strength)
 
 
@@ -567,10 +567,11 @@ def s2():
 
 def s3():
     cam = camera(36)
-    sun_ball(0.62)
+    _, corona = sun_ball(0.62, halo_size=3.4)
+    late.append(lambda s, u: setattr(corona, "location", -cam.location.normalized() * 2.8))  # glow stays behind Earth
     starfield(1500, 300, 0.0006, 9)
     R = 2.3
-    e, h = earth(0.32, (R, 0, 0), (1, 0, 0), strength=2.0)
+    e, h = earth(0.32, (R, 0, 0), (1, 0, 0), strength=2.0, night=0.2)
     ring = [(R * math.cos(a), R * math.sin(a), 0) for a in np.linspace(0, 2 * math.pi, 361)]
     tube("faint", ring, 0.006, emit("faint", (0.30, 0.36, 0.9), 0.45))
     a0 = -2.5
@@ -584,7 +585,7 @@ def s3():
         a = a0 + 5.2 * k
         p = Vector((R * math.cos(a), R * math.sin(a), 0))
         e.location = h.location = p
-        e.rotation_euler = (0.0, 0.41, 7 * u)
+        e.rotation_euler = (0.0, 0.41, 3.4 + 1.5 * u)
         lit.inputs[1].default_value = -p.normalized()
         hl.inputs[1].default_value = p.normalized()
         tr.data.bevel_factor_end = k
@@ -706,7 +707,7 @@ def s6():
     e1 = Vector((0, 1, 0))                 # in the orbit plane, square to the motion (+X)
     e2 = Vector((math.cos(math.radians(60)), 0, math.sin(math.radians(60))))
     sb, corona = sun_ball(0.27)
-    e, h = earth(0.21, (0, 0, 0), (1, 0, 0), strength=2.2)
+    e, h = earth(0.21, (0, 0, 0), (1, 0, 0), strength=2.2, night=0.35)
     lit = [n for n in e.data.materials[0].node_tree.nodes if n.type == "VECT_MATH" and n.operation == "DOT_PRODUCT"][0]
     hl = [n for n in h.data.materials[0].node_tree.nodes if n.type == "VECT_MATH" and n.operation == "DOT_PRODUCT"][1]
     starfield(1600, 300, 0.0006, 12)
@@ -728,7 +729,7 @@ def s6():
         L = mix(0.55, 4.0, u ** 0.9)
         p, c = pos(L), Vector((V * L, 0, 0))
         e.location = h.location = p
-        sb.location = corona.location = c
+        sb.location = c
         d = (c - p).normalized()
         lit.inputs[1].default_value = d
         hl.inputs[1].default_value = -d
@@ -741,6 +742,7 @@ def s6():
         dist = mix(5.2, 11.2, k)
         dr = Vector((0.35, -0.80, 0.48)).normalized()
         look(cam, tgt + dr * dist, tgt, mix(0.70, 0.88, k))
+        corona.location = c + (c - cam.location).normalized() * 1.4             # glow stays behind Earth
         txt.rotation_quaternion = cam.rotation_quaternion
         txt.location = st + cam.rotation_quaternion @ Vector((0, 0.26, 0.1))
         txt.scale = (dist / 9,) * 3
