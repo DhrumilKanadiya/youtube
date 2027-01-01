@@ -1,0 +1,62 @@
+{
+ "output": "render/spider-silk-car-short.mp4",
+ "aspect": "9:16",
+ "caption_style": "word-pop",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": "sfx.wav",
+ "music_volume": 0.5,
+ "scenes": [
+  {
+   "clip": "clips/c01.mp4",
+   "duration": 4.3,
+   "title": "HOLDS A CAR?",
+   "text": "On paper, a spider-silk cord thinner than a pencil could hold your car."
+  },
+  {
+   "clip": "clips/c02.mp4",
+   "duration": 3.25,
+   "title": "1/15 OF A HAIR",
+   "text": "One strand is about one fifteenth as wide as a hair.",
+   "caption": "One strand is about 1/15 as wide as a hair."
+  },
+  {
+   "clip": "clips/c03.mp4",
+   "duration": 2.85,
+   "title": "ABOUT 1 PENNY",
+   "text": "It holds a few grams. That's roughly one penny."
+  },
+  {
+   "clip": "clips/c04.mp4",
+   "duration": 2.8,
+   "title": "~1,000,000",
+   "text": "So bundle roughly a million strands together."
+  },
+  {
+   "clip": "clips/c05.mp4",
+   "duration": 5.35,
+   "title": "~4.7 MM",
+   "text": "For an average new car, that's under five millimeters wide. A pencil is about seven.",
+   "caption": "For an average new car, that's under 5 millimeters wide. A pencil is about 7."
+  },
+  {
+   "clip": "clips/c06.mp4",
+   "duration": 4.4,
+   "title": "STRETCHES ~27%",
+   "text": "But that's its snapping point. Silk stretches about a quarter before breaking."
+  },
+  {
+   "clip": "clips/c07.mp4",
+   "duration": 5.8,
+   "title": "1M+ SPIDERS",
+   "text": "Then there's getting enough silk. One golden cloth took over a million spiders, and about four years.",
+   "caption": "Then there's getting enough silk. One golden cloth took over a million spiders, and about 4 years."
+  },
+  {
+   "clip": "clips/c08.mp4",
+   "duration": 2.1,
+   "title": "WOULD YOU?",
+   "text": "So, would you stand under it?"
+  }
+ ]
+}
