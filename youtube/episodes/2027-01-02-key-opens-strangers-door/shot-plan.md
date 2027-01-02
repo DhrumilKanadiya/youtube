@@ -2,7 +2,7 @@
 
 **Total OpenArt credits: 0.** Made in Blender (Cycles, code-built 3D scenes), 9:16, 8 shots, 32.15 s planned.
 
-- **Status:** rendering in Blender; **not uploaded**. Uploading needs the owner's explicit OK for this video.
+- **Status:** MADE in Blender. Final cut 32.2 s, 1080x1920. **not uploaded**. Uploading needs the owner's explicit OK for this video.
 - **Why Blender:** `channel.md` on main has no standing OpenArt budget (PR #1 is unmerged) and no spend is approved for this Short. No OpenArt folder was made and nothing was generated there.
 - **Fact-check:** PASS. The "Must hold downstream" list in `factcheck.md` applies to the picture, titles, labels and cover.
 
