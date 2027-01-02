@@ -1,0 +1,63 @@
+{
+ "output": "render/strangers-key-short.mp4",
+ "aspect": "9:16",
+ "caption_style": "word-pop",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": "sfx.wav",
+ "music_volume": 0.5,
+ "scenes": [
+  {
+   "clip": "clips/c01.mp4",
+   "duration": 3.3,
+   "title": "STRANGER'S DOOR?",
+   "text": "Your house key could probably open a stranger's door."
+  },
+  {
+   "clip": "clips/c02.mp4",
+   "duration": 4.6,
+   "title": "5 PINS",
+   "text": "Inside many locks, five tiny spring-loaded pins stop the cylinder turning.",
+   "caption": "Inside many locks, 5 tiny spring-loaded pins stop the cylinder turning."
+  },
+  {
+   "clip": "clips/c03.mp4",
+   "duration": 2.9,
+   "title": "ALL 5 LINE UP",
+   "text": "The right key lines them all up at one edge."
+  },
+  {
+   "clip": "clips/c04.mp4",
+   "duration": 3.7,
+   "title": "1 WRONG = SHUT",
+   "text": "Then it turns. One wrong height, and it stays shut.",
+   "caption": "Then it turns. 1 wrong height, and it stays shut."
+  },
+  {
+   "clip": "clips/c05.mp4",
+   "duration": 5.6,
+   "title": "~10,000 PATTERNS",
+   "text": "But one very common American lock has about ten thousand key patterns, its maker says.",
+   "caption": "But one very common American lock has about 10,000 key patterns, its maker says."
+  },
+  {
+   "clip": "clips/c06.mp4",
+   "duration": 3.1,
+   "title": "~150M HOMES",
+   "text": "America has nearly one hundred fifty million homes.",
+   "caption": "America has nearly 150 million homes."
+  },
+  {
+   "clip": "clips/c07.mp4",
+   "duration": 4.85,
+   "title": "A MATCH?",
+   "text": "So patterns repeat. A common key probably fits a stranger's door somewhere."
+  },
+  {
+   "clip": "clips/c08.mp4",
+   "duration": 4.1,
+   "title": "ONE OF A KIND?",
+   "text": "Finding that door would be tough. Did you think yours was one of a kind?"
+  }
+ ]
+}
